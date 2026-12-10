@@ -1,0 +1,852 @@
+/* =========================================================
+   i18n · Diccionario de traducciones
+   Idiomas: ES (Español) · EN (English) · FR (Français) · DE (Deutsch)
+   ========================================================= */
+
+window.I18N = {
+
+  /* ============== ESPAÑOL ============== */
+  es: {
+    meta: {
+      title: 'Batiste Alandete Llopis · Ingeniero de Automatización',
+      description: 'Portfolio profesional de Batiste Alandete Llopis — ingeniero de automatización: PLC, robótica e IA industrial.'
+    },
+    nav: {
+      top: 'Volver arriba', skip: 'Saltar al contenido', main: 'Navegación principal', theme: 'Cambiar entre tema claro y oscuro', lang: 'Idioma', menu: 'Menú',
+      about: 'Sobre mí',
+      experience: 'Experiencia',
+      projects: 'Proyectos',
+      ai: 'IA',
+      titulos: 'Títulos',
+      skills: 'Skills',
+      contact: 'Contacto'
+    },
+    hero: {
+      eyebrow: 'Ingeniero de automatización',
+      role: 'PLC · Robótica · <em>IA Industrial</em>',
+      lead: 'Programo PLC y robots y pongo líneas en marcha. He trabajado en proyectos para <strong>Tesla</strong>, <strong>Mercedes-Benz</strong>, <strong>Ford</strong> y <strong>Forvia</strong>, y construyo herramientas con IA para fabricación.',
+      metaLocation: 'Ubicación',
+      metaLocationVal: 'Valencia, España',
+      metaExperience: 'Experiencia',
+      metaExperienceVal: '+7 años',
+      metaAvailability: 'Disponibilidad',
+      metaAvailabilityVal: 'Viajar · Carnet B',
+      ctaProjects: 'Ver proyectos',
+      ctaContact: 'Contactar',
+      ctaCv: 'Descargar CV', cvHref: 'assets/docs/CV_Batiste_Alandete_ES.pdf'
+    },
+    about: {
+      title: 'Sobre mí',
+      lead: 'Ingeniero de automatización especializado en programación de <strong>PLC</strong>, integración <strong>robótica</strong> y sistemas industriales. He liderado proyectos desde el concepto hasta la puesta en marcha, con soluciones llave en mano.',
+      p2: 'Cuento con una sólida trayectoria en liderazgo técnico, mentoría de ingenieros junior y desarrollo de estándares internos de programación. He completado el máster en <strong>Inteligencia Artificial aplicada a la industria</strong> y hoy combino la programación de PLC en K-LAGAN, para TGW Logistics, con el desarrollo de soluciones basadas en IA para fabricación y herramientas propias.',
+      p3: 'Me enfoco en la mejora continua, el desarrollo de sistemas fiables y el diseño de arquitecturas de automatización escalables.',
+      langSpanish: 'Español', langSpanishLvl: 'Nativo',
+      langValencian: 'Valenciano', langValencianLvl: 'Nativo',
+      langEnglish: 'Inglés', langEnglishLvl: 'Intermedio',
+      langGerman: 'Alemán', langGermanLvl: 'A1 (estudiando)'
+    },
+    stats: {
+      aria: 'Cifras',
+      yearsVal: '+7', yearsLabel: 'Años de experiencia',
+      clientsVal: '9+', clientsLabel: 'Marcas y clientes industriales',
+      countriesVal: '3', countriesLabel: 'Países de trabajo',
+      projectsVal: '6', projectsLabel: 'Celdas en mi mayor línea'
+    },
+    arch: { steps: 'Cómo funciona', map: 'Arquitectura del sistema', privacy: 'Por políticas de privacidad no publico fotos de este proyecto.', seeAutis: 'Verlo mejor en la web de AUTIS', seeAgfra: 'Verlo mejor en la web de AGFRA', te1: 'Paragolpes en la mesa de inspección', te2: 'La visión identifica el modelo', te3: 'El robot ajusta su trayectoria a ese modelo', te4: 'Dos KUKA inspeccionan la pintura', me1: 'Visión y computación generan la malla de puntos', me2: 'El PLC lanza el ciclo automático', me3: 'El FANUC se posiciona en cada punto', me4: 'La herramienta 3M repara el defecto', fo1: 'Identificación del tanque por RFID o código', fo2: 'Comprobación de enclavamientos de seguridad', fo3: 'Llenado regulado con PWM y PID', fo4: 'Medida de caudal y presión, y trazabilidad', vision: 'Sistema de visión', ipc: 'PC industrial con software 3M', hmi: 'Pantalla de operador', plcMaster: 'PLC maestro de la célula', plcCycle: 'PLC: ciclo automático e integración', safetyPlc: 'PLC de seguridad Allen-Bradley', robot1: 'Robot de inspección 1', robot2: 'Robot de inspección 2', robot: 'Robot de reparación', tool: 'Herramienta abrasiva', valves: 'Válvulas ATEX (12 V)', meters: 'Caudal y presión', trace: 'Trazabilidad' },
+    photo: { tgw: 'Imagen ilustrativa · almacén automático de TGW · foto: TGWmechanics, CC BY-SA 3.0', tgwAlt: 'Lanzaderas en un almacén automático', },
+    diagram: {
+      p1: 'Arquitectura de la célula Tesla: visión Cognex, PLC Siemens y dos robots KUKA', p2: 'Arquitectura de la célula Mercedes-Benz: visión, PLC Siemens, PC Beckhoff, robot FANUC y herramienta 3M', p3: 'Arquitectura del sistema de hidrógeno de Forvia: HMI, PLC de seguridad Allen-Bradley, válvulas, caudal y trazabilidad',
+      label: 'Arquitectura del sistema',
+      tesla: {
+        vision: 'Sistema de Visión',
+        plc: 'PLC Maestro',
+        robot1: 'Robot KUKA KRC5 #1',
+        robot2: 'Robot KUKA KRC5 #2',
+        table: 'Mesas de Inspección'
+      },
+      mercedes: {
+        vision: 'Sistema de Visión',
+        plc: 'PLC Siemens V17',
+        beckhoff: 'PC Beckhoff (SW 3M)',
+        robot: 'Robot FANUC',
+        tool: 'Herramienta 3M'
+      },
+      forvia: {
+        hmi: 'HMI PanelView',
+        plc: 'Allen-Bradley Safety PLC',
+        valves: 'Válvulas ATEX (12V)',
+        flow: 'Caudal · Flujo · Presión',
+        trace: 'Trazabilidad (RFID · Código)'
+      }
+    },
+    experience: {
+      title: 'Experiencia',
+      j0Date: 'Jun 2026 — Presente',
+      j0Role: 'Programador PLC · Intralogística',
+      j0Company: 'K-LAGAN · para TGW Logistics',
+      j0B1: 'Programación de PLC Siemens para sistemas de intralogística y almacenes automatizados de TGW Logistics.',
+      j0B2: 'Trabajo integrado en el equipo de proyecto del cliente, con sus estándares de programación y validación.',
+      j1Date: 'Jun 2024 — May 2026',
+      j1Role: 'Ingeniero Líder de Automatización · PLC, Robótica e IA Industrial',
+      j1Company: 'AGFRA · Silla, España',
+      j1B1: 'Proyectos de automatización industrial llave en mano, desde diseño hasta puesta en marcha.',
+      j1B2: 'Programación de PLC y robots industriales para líneas de producción complejas.',
+      j1B3: 'Liderazgo técnico de equipos de automatización y mentoría de ingenieros junior.',
+      j1B4: 'Desarrollo de soluciones de IA aplicadas a entornos industriales y exploración de nuevas líneas tecnológicas.',
+      j1B5: 'Investigación de programas públicos de financiación para innovación en proyectos industriales de IA.',
+      j2Date: 'Jun 2023 — Jun 2024',
+      j2Role: 'Programador PLC y Robot',
+      j2Company: 'AUTIS Ingenieros · Gandía, España',
+      j2B1: 'Desarrollo de células robóticas para clientes como <strong>Tesla</strong> y <strong>Mercedes-Benz</strong>.',
+      j2B2: 'Programación KUKA, Fanuc y PLC Siemens / Allen-Bradley para automoción.',
+      j2B3: 'Participación en Buy-Offs ante cliente y validación de sistemas safety.',
+      j3Date: 'Jun 2019 — Jun 2023',
+      j3Role: 'Programador PLC y Robot',
+      j3Company: 'Tecnología de Automatización Mafelec · El Romaní, España',
+      j3B1: 'Programación PLC para clientes en automoción, electrodomésticos y alimentación.',
+      j3B2: 'Trabajo en planta en España y Europa: Valeo, Mahle, CampoFrío, Ford (Rumanía), Forvia (Francia).',
+      j3B3: 'Implementación de estándares específicos: BSH, Tesla, EMS240/EMS180, estándar Belga.',
+      j4Date: 'Jun 2018 — Jun 2019',
+      j4Role: 'Programador PLC · Formación Profesional Dual',
+      j4Company: 'Tecnología de Automatización Mafelec · El Romaní, España',
+      j4B1: 'Formación dual durante el ciclo de Técnico Superior en Automatización y Robótica Industrial.',
+      j4B2: 'Primer contacto profesional con PLC Siemens y entornos de fabricación reales.'
+    },
+    projects: {
+      spec: { cells: 'Celdas robotizadas', screw: 'Atornillado', screwVal: 'Par y ángulo', robots: 'Robots', robot: 'Robot', sim: 'Simulación', vision: 'Visión', dest: 'Destino', plc: 'PLC', tool: 'Herramienta', pressure: 'Presión', safety: 'Seguridad', hmi: 'HMI', berlin: 'Planta de Berlín', bar200: 'Hasta 200 bar' },
+      title: 'Proyectos destacados',
+      p0Date: 'Sep 2025 — Feb 2026', p0Title: 'Línea robotizada de montaje de inversores de potencia (Power Electronics)', p0Role: 'Responsable de programación PLC y robótica', p0Desc: 'Línea de <strong>6 celdas automatizadas</strong> para montar la etapa de un inversor de potencia: ensamblaje, atornillado, manipulación robotizada y verificación eléctrica final.', p0B1: 'Programa de control completo en <strong>Siemens TIA Portal</strong>, modular y escalable.', p0B2: 'Secuencia de línea: estados, sincronización entre estaciones y control de buffers.', p0B3: 'Trazabilidad de referencias, tiempos de ciclo, resultados de test y estado de cada estación.', p0B4: 'HMI en <strong>WinCC</strong> para operación, diagnóstico y alarmas.', p0B5: 'Integración por <strong>Profinet</strong> y TCP/IP de robots, atornilladores, lectores de código y equipos de test.', 
+      p1Date: 'Jul — Ago 2023',
+      p1Title: 'RSVS Tesla — Paint Inspection Line With Robots',
+      p1Role: 'Programador de Robots',
+      p1Desc: 'Automatización de una célula de inspección visual de paragolpes para Tesla, adaptada a diferentes modelos con altos requerimientos de precisión y eficiencia. Participación en el Buy-Off antes del envío a la planta de <strong>Berlín</strong>.',
+      p1B1: 'Programación de <strong>2 robots KUKA KRC5</strong> (KR120 r3900-2 k) sobre dos mesas de inspección.',
+      p1B2: 'Simulación con <strong>KUKA Sim Pro 3.1</strong> y ajuste con WorkVisual V5.',
+      p1B3: 'Ajuste dinámico de trayectorias según modelo, en función del sistema de visión.',
+      p1B4: 'Validación de la parte de <strong>Safety 270</strong> del robot.',
+      p1B5: 'Documentación final y backups completos de robots y PLC.',
+      p2Date: 'May — Jun 2024',
+      p2Title: 'Automatic Repair System (PoC con herramienta 3M)',
+      p2Role: 'Programador de Robots y PLC',
+      p2Desc: 'Desarrollo I+D de una célula robótica de reparación automatizada de defectos en carrocerías como <strong>Proof of Concept</strong> para Mercedes-Benz. El éxito del PoC validó la viabilidad industrial y abrió la puerta a un proyecto completo en planta.',
+      p2B1: 'Programación robot <strong>FANUC</strong> mediante TPE y simulación en <strong>Roboguide V9</strong>.',
+      p2B2: 'PLC <strong>Siemens V17</strong> para ciclo automático, integración con visión y herramienta 3M.',
+      p2B3: 'Comunicación con <strong>PC Beckhoff</strong> que aloja el software 3M de la herramienta abrasiva.',
+      p2B4: 'Validación directa ante cliente ejecutando ciclos en vivo.',
+      p2B5: 'Coordinación con departamentos de visión y computación para la malla de puntos de reparación.',
+      p3Date: 'Ene — Jul 2025',
+      p3Title: 'Automated Hydrogen Tank Filling System',
+      p3Role: 'Responsable de Programación PLC',
+      p3Desc: 'Sistema de llenado automatizado de tanques de hidrógeno, diseñado para alta presión (<strong>hasta 200 bares</strong>) y baja presión, cumpliendo estrictos requerimientos de seguridad <strong>ATEX</strong>.',
+      p3B1: 'Desarrollo completo en <strong>Allen-Bradley Safety PLC</strong> con Studio 5000.',
+      p3B2: 'Control de válvulas y actuadores con señales <strong>intrínsecamente seguras (12V)</strong>.',
+      p3B3: 'Desarrollo de <strong>PWM</strong> para control de abertura OTV y <strong>PID</strong> para llenado.',
+      p3B4: 'HMI <strong>PanelView</strong> en FactoryTalk 13 para operación segura.',
+      p3B5: 'Integración multi-protocolo: Modbus RTU-485 (caudal/flujo/presión), TCP/IP, RFID, lectores de código.',
+      p3B6: 'Estándar de trazabilidad personalizado y enclavamientos de seguridad en lógica y hardware.'
+    },
+    ai: {
+      title: 'Proyectos con IA',
+      lead: 'Aplicaciones que me interesan o resuelven un problema real. Yo defino el problema, dirijo a los asistentes de IA y reviso el resultado: no me presento como desarrollador de software, sino como ingeniero de automatización que sabe sacarles partido.',
+      solves: 'Resuelve:',
+      filter: 'Filtrar por categoría',
+      cat: { all: 'Todos', apps: 'Apps', industrial: 'Industrial', rag: 'Asistentes RAG', trading: 'Trading', research: 'Investigación', study: 'Estudios' },
+      st: { active: 'Activo', paused: 'Parado', done: 'Completado', doc: 'Documentación', proto: 'Prototipo' }
+    },
+    titulos: {
+      title: 'Títulos y certificados',
+      lead: 'Mi formación en imágenes de los originales, a alta resolución. He tapado el DNI y los códigos de verificación. El Título Propio de UNIR no tiene carácter oficial, como indica el propio documento.',
+      cat: { all: 'Todos', master: 'Título UNIR', fp: 'Título oficial FP', robotica: 'Robótica', ia: 'Inteligencia artificial', industria: 'Industria 4.0', electricidad: 'Electricidad y prevención', otros: 'Otros' },
+      view: 'Ver certificado', pages: 'páginas', full: 'Abrir imagen completa', prev: 'Anterior', next: 'Siguiente', close: 'Cerrar', filter: 'Filtrar por categoría'
+    },
+    clients: { title: 'Clientes y plantas en las que he trabajado' },
+    techStack: {
+      title: 'Stack tecnológico',
+      subtitle: 'Marcas y plataformas con las que trabajo a diario'
+    },
+    skills: {
+      title: 'Skills técnicas',
+      b1Title: 'Automatización & PLC',
+      b2Title: 'Robótica & Simulación',
+      b3Title: 'SCADA, HMI & Visión',
+      b4Title: 'Protocolos industriales',
+      b5Title: 'Lenguajes & Normativa',
+      b6Title: 'Estándares de cliente',
+      b6i1: 'DCP (Diagnostic Control Program)',
+      b6i2: 'EMS240 / EMS180 (control de plantas)',
+      b6i3: 'Estándares planta Montaje · Pinturas · Belga',
+      b6i4: 'Estándar Tesla (robots industriales)',
+      b6i5: 'Estándar BSH (electrodomésticos)',
+      b6i6: 'Estándar Forvia Hidrógeno (GLOBAL_FSE-S-PSE-E005_OT)',
+      b5i1: 'IEC 61131-3: Ladder, FBD, SCL, ST, SFC',
+      b5i2: 'Python (nivel básico) · apps desarrolladas orquestando asistentes de IA',
+      b5i3: 'ISA-95 · IEC 61508 · ISO 13849 · IEC 62443'
+    },
+    education: {
+      title: 'Formación',
+      e1Period: 'Nov 2025 — Jul 2026',
+      e1Title: 'Máster no universitario en Inteligencia Artificial en Procesos Industriales y Manufactura (Título Propio)',
+      e1Inst: 'UNIR — Universidad Internacional de La Rioja · 1.500 h · 60 ECTS · Sobresaliente (9,11)',
+      e2Period: '2017 — 2019',
+      e2Title: 'Técnico Superior en Automatización y Robótica Industrial (Formación Profesional · título oficial)',
+      e2Inst: 'I.E.S. Bernat Guinovart · Algemesí, España · Calificación 7,80',
+      e3Period: '2013 — 2017',
+      e3Title: 'Bachillerato Científico',
+      e3Inst: 'I.E.S. Sant Vicent Ferrer · Algemesí, España'
+    },
+    contact: {
+      eyebrow: 'Contacto',
+      labelEmail: 'Email',
+      labelLinkedin: 'LinkedIn',
+      labelLocation: 'Ubicación',
+      valLocation: 'Valencia, España',
+      formTitle: 'Déjame tu contacto',
+      formName: 'Nombre',
+      formContact: 'Email o teléfono',
+      formMessage: 'Cuéntame brevemente qué necesitas',
+      formSend: 'Enviar',
+      formNote: 'Al enviar se abre tu programa de correo con el mensaje ya preparado.',
+      formSubject: 'Contacto desde el portfolio'
+    },
+    footer: {
+      copyright: '© <span id="year"></span> Batiste Alandete Llopis',
+      back: 'Volver arriba',
+      creditsTitle: 'Créditos de imágenes',
+      credits: 'Logos: marcas registradas de sus propietarios, usadas solo para identificar clientes. Fotos ilustrativas de Wikimedia Commons (CC BY-SA): robots KUKA, AKomkova (4.0); almacén TGW, TGWmechanics (3.0). Detalle en assets/img/stock/CREDITS.md.'
+    }
+  },
+
+  /* ============== ENGLISH ============== */
+  en: {
+    meta: {
+      title: 'Batiste Alandete Llopis · Automation Engineer',
+      description: 'Professional portfolio of Batiste Alandete Llopis — automation engineer: PLC, robotics and industrial AI.'
+    },
+    nav: {
+      top: 'Back to top', skip: 'Skip to content', main: 'Main navigation', theme: 'Switch between light and dark theme', lang: 'Language', menu: 'Menu',
+      about: 'About',
+      experience: 'Experience',
+      projects: 'Projects',
+      ai: 'AI',
+      titulos: 'Credentials',
+      skills: 'Skills',
+      contact: 'Contact'
+    },
+    hero: {
+      eyebrow: 'Automation engineer',
+      role: 'PLC · Robotics · <em>Industrial AI</em>',
+      lead: 'I program PLCs and robots and commission production lines. I have worked on projects for <strong>Tesla</strong>, <strong>Mercedes-Benz</strong>, <strong>Ford</strong> and <strong>Forvia</strong>, and I build AI tools for manufacturing.',
+      metaLocation: 'Location',
+      metaLocationVal: 'Valencia, Spain',
+      metaExperience: 'Experience',
+      metaExperienceVal: '+7 years',
+      metaAvailability: 'Availability',
+      metaAvailabilityVal: 'Travel · Driving licence B',
+      ctaProjects: 'View projects',
+      ctaContact: 'Get in touch',
+      ctaCv: 'Download CV', cvHref: 'assets/docs/CV_Batiste_Alandete_EN.pdf'
+    },
+    about: {
+      title: 'About me',
+      lead: 'Automation engineer specialised in <strong>PLC</strong> programming, <strong>robotic</strong> integration and industrial systems. I have led projects from concept to commissioning, delivering turnkey solutions.',
+      p2: 'I have a solid track record in technical leadership, mentoring junior engineers and developing internal programming standards. I have completed my master’s in <strong>Artificial Intelligence applied to industry</strong> and now combine PLC programming at K-LAGAN, for TGW Logistics, with building AI-based solutions for manufacturing and tools of my own.',
+      p3: 'My focus is on continuous improvement, reliable systems and the design of scalable automation architectures.',
+      langSpanish: 'Spanish', langSpanishLvl: 'Native',
+      langValencian: 'Valencian', langValencianLvl: 'Native',
+      langEnglish: 'English', langEnglishLvl: 'Intermediate',
+      langGerman: 'German', langGermanLvl: 'A1 (learning)'
+    },
+    stats: {
+      aria: 'Key figures',
+      yearsVal: '+7', yearsLabel: 'Years of experience',
+      clientsVal: '9+', clientsLabel: 'Industrial brands and clients',
+      countriesVal: '3', countriesLabel: 'Countries worked in',
+      projectsVal: '6', projectsLabel: 'Cells on my largest line'
+    },
+    arch: { steps: 'How it works', map: 'System architecture', privacy: 'Due to privacy policies I don’t publish photos of this project.', seeAutis: 'See it on the AUTIS website', seeAgfra: 'See it on the AGFRA website', te1: 'Bumper on the inspection table', te2: 'Vision identifies the model', te3: 'The robot adapts its path to that model', te4: 'Two KUKA robots inspect the paint', me1: 'Vision and computing build the repair point mesh', me2: 'The PLC starts the automatic cycle', me3: 'The FANUC moves to each point', me4: 'The 3M tool repairs the defect', fo1: 'Tank identification by RFID or barcode', fo2: 'Safety interlock checks', fo3: 'Filling regulated with PWM and PID', fo4: 'Flow and pressure measurement, and traceability', vision: 'Vision system', ipc: 'Industrial PC running 3M software', hmi: 'Operator screen', plcMaster: 'Cell master PLC', plcCycle: 'PLC: automatic cycle and integration', safetyPlc: 'Allen-Bradley safety PLC', robot1: 'Inspection robot 1', robot2: 'Inspection robot 2', robot: 'Repair robot', tool: 'Abrasive tool', valves: 'ATEX valves (12 V)', meters: 'Flow and pressure', trace: 'Traceability' },
+    photo: { tgw: 'Illustrative image · TGW automated warehouse · photo: TGWmechanics, CC BY-SA 3.0', tgwAlt: 'Shuttles in an automated warehouse', },
+    diagram: {
+      p1: 'Tesla cell architecture: Cognex vision, Siemens PLC and two KUKA robots', p2: 'Mercedes-Benz cell architecture: vision, Siemens PLC, Beckhoff PC, FANUC robot and 3M tool', p3: 'Forvia hydrogen system architecture: HMI, Allen-Bradley safety PLC, valves, flow and traceability',
+      label: 'System architecture',
+      tesla: {
+        vision: 'Vision System',
+        plc: 'Master PLC',
+        robot1: 'KUKA KRC5 Robot #1',
+        robot2: 'KUKA KRC5 Robot #2',
+        table: 'Inspection Tables'
+      },
+      mercedes: {
+        vision: 'Vision System',
+        plc: 'Siemens PLC V17',
+        beckhoff: 'Beckhoff PC (3M SW)',
+        robot: 'FANUC Robot',
+        tool: '3M Tool'
+      },
+      forvia: {
+        hmi: 'PanelView HMI',
+        plc: 'Allen-Bradley Safety PLC',
+        valves: 'ATEX Valves (12V)',
+        flow: 'Flow · Rate · Pressure',
+        trace: 'Traceability (RFID · Code)'
+      }
+    },
+    experience: {
+      title: 'Experience',
+      j0Date: 'Jun 2026 — Present',
+      j0Role: 'PLC Programmer · Intralogistics',
+      j0Company: 'K-LAGAN · for TGW Logistics',
+      j0B1: 'Siemens PLC programming for TGW Logistics intralogistics and automated warehouse systems.',
+      j0B2: 'Embedded in the client’s project team, working to their programming and validation standards.',
+      j1Date: 'Jun 2024 — May 2026',
+      j1Role: 'Lead Automation Engineer · PLC, Robotics & Industrial AI',
+      j1Company: 'AGFRA · Silla, Spain',
+      j1B1: 'Turnkey industrial automation projects, from design to commissioning.',
+      j1B2: 'PLC and industrial robot programming for complex production lines.',
+      j1B3: 'Technical leadership of automation teams and mentoring of junior engineers.',
+      j1B4: 'Development of AI solutions for industrial environments and exploration of new technological lines.',
+      j1B5: 'Research of public funding programmes for innovation in industrial AI projects.',
+      j2Date: 'Jun 2023 — Jun 2024',
+      j2Role: 'PLC & Robot Programmer',
+      j2Company: 'AUTIS Ingenieros · Gandía, Spain',
+      j2B1: 'Development of robotic cells for clients such as <strong>Tesla</strong> and <strong>Mercedes-Benz</strong>.',
+      j2B2: 'KUKA, Fanuc and Siemens / Allen-Bradley PLC programming for the automotive sector.',
+      j2B3: 'Participation in customer Buy-Offs and validation of safety systems.',
+      j3Date: 'Jun 2019 — Jun 2023',
+      j3Role: 'PLC & Robot Programmer',
+      j3Company: 'Tecnología de Automatización Mafelec · El Romaní, Spain',
+      j3B1: 'PLC programming for clients in automotive, home appliances and food sectors.',
+      j3B2: 'On-site work across Spain and Europe: Valeo, Mahle, CampoFrío, Ford (Romania), Forvia (France).',
+      j3B3: 'Implementation of specific standards: BSH, Tesla, EMS240/EMS180, Belgian standard.',
+      j4Date: 'Jun 2018 — Jun 2019',
+      j4Role: 'PLC Programmer · Dual Vocational Training',
+      j4Company: 'Tecnología de Automatización Mafelec · El Romaní, Spain',
+      j4B1: 'Dual training during the Higher Vocational Technician programme in Industrial Automation and Robotics.',
+      j4B2: 'First professional contact with Siemens PLC and real manufacturing environments.'
+    },
+    projects: {
+      spec: { cells: 'Robot cells', screw: 'Screwdriving', screwVal: 'Torque and angle', robots: 'Robots', robot: 'Robot', sim: 'Simulation', vision: 'Vision', dest: 'Destination', plc: 'PLC', tool: 'Tool', pressure: 'Pressure', safety: 'Safety', hmi: 'HMI', berlin: 'Berlin plant', bar200: 'Up to 200 bar' },
+      title: 'Featured projects',
+      p0Date: 'Sep 2025 — Feb 2026', p0Title: 'Robotic power inverter assembly line (Power Electronics)', p0Role: 'PLC and robot programming lead', p0Desc: 'Line of <strong>6 automated cells</strong> assembling the power stage of an inverter: mechanical assembly, screwdriving, robot handling and final electrical test.', p0B1: 'Complete control program in <strong>Siemens TIA Portal</strong>, modular and scalable.', p0B2: 'Line sequence: states, station synchronisation and buffer control.', p0B3: 'Traceability of part references, cycle times, test results and station status.', p0B4: '<strong>WinCC</strong> HMI for operation, diagnostics and alarms.', p0B5: 'Integration over <strong>Profinet</strong> and TCP/IP of robots, screwdrivers, code readers and test equipment.', 
+      p1Date: 'Jul — Aug 2023',
+      p1Title: 'RSVS Tesla — Paint Inspection Line With Robots',
+      p1Role: 'Robot Programmer',
+      p1Desc: 'Automation of a visual inspection cell for Tesla bumpers, adapted to different models with high precision and efficiency requirements. Participation in the Buy-Off before shipment to the <strong>Berlin</strong> plant.',
+      p1B1: 'Programming of <strong>2 KUKA KRC5 robots</strong> (KR120 r3900-2 k) on two inspection tables.',
+      p1B2: 'Simulation with <strong>KUKA Sim Pro 3.1</strong> and tuning with WorkVisual V5.',
+      p1B3: 'Dynamic trajectory adjustment per model, based on the vision system.',
+      p1B4: 'Validation of the robot <strong>Safety 270</strong> module.',
+      p1B5: 'Final documentation and complete backups of robots and PLC.',
+      p2Date: 'May — Jun 2024',
+      p2Title: 'Automatic Repair System (PoC with 3M tool)',
+      p2Role: 'Robot & PLC Programmer',
+      p2Desc: 'R&D development of an automated robotic cell to repair body defects as a <strong>Proof of Concept</strong> for Mercedes-Benz. The successful PoC validated industrial feasibility and opened the door to a full plant project.',
+      p2B1: '<strong>FANUC</strong> robot programming via TPE and simulation in <strong>Roboguide V9</strong>.',
+      p2B2: '<strong>Siemens V17</strong> PLC for automatic cycle, vision integration and 3M tool control.',
+      p2B3: 'Communication with the <strong>Beckhoff PC</strong> hosting the 3M abrasive tool software.',
+      p2B4: 'Live validation in front of the customer running cycles in real time.',
+      p2B5: 'Coordination with vision and computing departments for the repair point mesh.',
+      p3Date: 'Jan — Jul 2025',
+      p3Title: 'Automated Hydrogen Tank Filling System',
+      p3Role: 'PLC Programming Lead',
+      p3Desc: 'Automated hydrogen tank filling system, designed for high pressure (<strong>up to 200 bar</strong>) and low pressure, complying with strict <strong>ATEX</strong> safety requirements.',
+      p3B1: 'Full development in <strong>Allen-Bradley Safety PLC</strong> with Studio 5000.',
+      p3B2: 'Valve and actuator control with <strong>intrinsically safe signals (12V)</strong>.',
+      p3B3: 'Development of <strong>PWM</strong> for OTV valve opening and <strong>PID</strong> for tank filling.',
+      p3B4: '<strong>PanelView</strong> HMI on FactoryTalk 13 for safe operator interaction.',
+      p3B5: 'Multi-protocol integration: Modbus RTU-485 (flow/pressure), TCP/IP, RFID, barcode readers.',
+      p3B6: 'Custom traceability standard and safety interlocks in both logic and hardware.'
+    },
+    ai: {
+      title: 'AI-built projects',
+      lead: 'Apps that interest me or solve a real problem. I define the problem, direct the AI assistants and review the result: I do not present myself as a software developer, but as an automation engineer who knows how to get the most out of them.',
+      solves: 'Solves:',
+      filter: 'Filter by category',
+      cat: { all: 'All', apps: 'Apps', industrial: 'Industrial', rag: 'RAG assistants', trading: 'Trading', research: 'Research', study: 'Studies' },
+      st: { active: 'Active', paused: 'Paused', done: 'Completed', doc: 'Documentation', proto: 'Prototype' }
+    },
+    titulos: {
+      title: 'Degrees and certificates',
+      lead: 'My training as high-resolution images of the originals. I have covered the national ID number and verification codes. The UNIR degree is an own (non-official) degree, as the document itself states.',
+      cat: { all: 'All', master: 'UNIR degree', fp: 'Official VET degree', robotica: 'Robotics', ia: 'Artificial intelligence', industria: 'Industry 4.0', electricidad: 'Electrical and safety', otros: 'Other' },
+      view: 'View certificate', pages: 'pages', full: 'Open full image', prev: 'Previous', next: 'Next', close: 'Close', filter: 'Filter by category'
+    },
+    clients: { title: 'Clients and plants I have worked at' },
+    techStack: {
+      title: 'Tech stack',
+      subtitle: 'Brands and platforms I work with daily'
+    },
+    skills: {
+      title: 'Technical skills',
+      b1Title: 'Automation & PLC',
+      b2Title: 'Robotics & Simulation',
+      b3Title: 'SCADA, HMI & Vision',
+      b4Title: 'Industrial protocols',
+      b5Title: 'Languages & Standards',
+      b6Title: 'Customer standards',
+      b6i1: 'DCP (Diagnostic Control Program)',
+      b6i2: 'EMS240 / EMS180 (plant control)',
+      b6i3: 'Assembly · Paint · Belgian shop floor standards',
+      b6i4: 'Tesla standard (industrial robots)',
+      b6i5: 'BSH standard (home appliances)',
+      b6i6: 'Forvia Hydrogen standard (GLOBAL_FSE-S-PSE-E005_OT)',
+      b5i1: 'IEC 61131-3: Ladder, FBD, SCL, ST, SFC',
+      b5i2: 'Python (basic) · apps built by directing AI assistants',
+      b5i3: 'ISA-95 · IEC 61508 · ISO 13849 · IEC 62443'
+    },
+    education: {
+      title: 'Education',
+      e1Period: 'Nov 2025 — Jul 2026',
+      e1Title: 'Non-university master’s in Artificial Intelligence in Industrial and Manufacturing Processes (own degree)',
+      e1Inst: 'UNIR — International University of La Rioja · 1,500 h · 60 ECTS · Outstanding (9.11)',
+      e2Period: '2017 — 2019',
+      e2Title: 'Higher Vocational Technician in Industrial Automation and Robotics (official VET degree)',
+      e2Inst: 'I.E.S. Bernat Guinovart · Algemesí, Spain · Grade 7.80',
+      e3Period: '2013 — 2017',
+      e3Title: 'Scientific Baccalaureate',
+      e3Inst: 'I.E.S. Sant Vicent Ferrer · Algemesí, Spain'
+    },
+    contact: {
+      eyebrow: 'Contact',
+      labelEmail: 'Email',
+      labelLinkedin: 'LinkedIn',
+      labelLocation: 'Location',
+      valLocation: 'Valencia, Spain',
+      formTitle: 'Leave me your details',
+      formName: 'Name',
+      formContact: 'Email or phone',
+      formMessage: 'Briefly, what do you need?',
+      formSend: 'Send',
+      formNote: 'Sending opens your email app with the message ready.',
+      formSubject: 'Contact from your portfolio'
+    },
+    footer: {
+      copyright: '© <span id="year"></span> Batiste Alandete Llopis',
+      back: 'Back to top',
+      creditsTitle: 'Image credits',
+      credits: 'Logos: registered trademarks of their owners, used only to identify clients. Illustrative photos from Wikimedia Commons (CC BY-SA): KUKA robots, AKomkova (4.0); TGW warehouse, TGWmechanics (3.0). Details in assets/img/stock/CREDITS.md.'
+    }
+  },
+
+  /* ============== FRANÇAIS ============== */
+  fr: {
+    meta: {
+      title: 'Batiste Alandete Llopis · Ingénieur en Automatisation',
+      description: 'Portfolio professionnel de Batiste Alandete Llopis — ingénieur en automatisation : automates, robotique et IA industrielle.'
+    },
+    nav: {
+      top: 'Retour en haut', skip: 'Aller au contenu', main: 'Navigation principale', theme: 'Basculer entre thème clair et sombre', lang: 'Langue', menu: 'Menu',
+      about: 'À propos',
+      experience: 'Expérience',
+      projects: 'Projets',
+      ai: 'IA',
+      titulos: 'Diplômes',
+      skills: 'Compétences',
+      contact: 'Contact'
+    },
+    hero: {
+      eyebrow: 'Ingénieur en automatisation',
+      role: 'Automates · Robotique · <em>IA industrielle</em>',
+      lead: 'Je programme des automates et des robots et je mets des lignes en service. J’ai travaillé sur des projets pour <strong>Tesla</strong>, <strong>Mercedes-Benz</strong>, <strong>Ford</strong> et <strong>Forvia</strong>, et je construis des outils d’IA pour la fabrication.',
+      metaLocation: 'Localisation',
+      metaLocationVal: 'Valence, Espagne',
+      metaExperience: 'Expérience',
+      metaExperienceVal: '+7 ans',
+      metaAvailability: 'Disponibilité',
+      metaAvailabilityVal: 'Déplacements · Permis B',
+      ctaProjects: 'Voir les projets',
+      ctaContact: 'Me contacter',
+      ctaCv: 'Télécharger le CV', cvHref: 'assets/docs/CV_Batiste_Alandete_EN.pdf'
+    },
+    about: {
+      title: 'À propos',
+      lead: 'Ingénieur en automatisation spécialisé en programmation d’<strong>automates</strong>, en intégration <strong>robotique</strong> et en systèmes industriels. J’ai piloté des projets du concept à la mise en service, avec des solutions clé en main.',
+      p2: 'Je dispose d’une solide expérience en leadership technique, en mentorat d’ingénieurs juniors et en développement de standards internes de programmation. J’ai terminé mon master en <strong>Intelligence Artificielle appliquée à l’industrie</strong> et je combine aujourd’hui la programmation d’automates chez K-LAGAN, pour TGW Logistics, avec le développement de solutions basées sur l’IA pour la fabrication et d’outils personnels.',
+      p3: 'Je me concentre sur l’amélioration continue, le développement de systèmes fiables et la conception d’architectures d’automatisation évolutives.',
+      langSpanish: 'Espagnol', langSpanishLvl: 'Natif',
+      langValencian: 'Valencien', langValencianLvl: 'Natif',
+      langEnglish: 'Anglais', langEnglishLvl: 'Intermédiaire',
+      langGerman: 'Allemand', langGermanLvl: 'A1 (en cours)'
+    },
+    stats: {
+      aria: 'Chiffres clés',
+      yearsVal: '+7', yearsLabel: 'Années d’expérience',
+      clientsVal: '9+', clientsLabel: 'Marques et clients industriels',
+      countriesVal: '3', countriesLabel: 'Pays d’intervention',
+      projectsVal: '6', projectsLabel: 'Cellules sur ma plus grande ligne'
+    },
+    arch: { steps: 'Fonctionnement', map: 'Architecture du système', privacy: 'Pour des raisons de confidentialité, je ne publie pas de photos de ce projet.', seeAutis: 'Le voir sur le site d’AUTIS', seeAgfra: 'Le voir sur le site d’AGFRA', te1: 'Pare-chocs sur la table d’inspection', te2: 'La vision identifie le modèle', te3: 'Le robot adapte sa trajectoire à ce modèle', te4: 'Deux KUKA inspectent la peinture', me1: 'Vision et calcul génèrent le maillage des points', me2: 'L’automate lance le cycle automatique', me3: 'Le FANUC se place sur chaque point', me4: 'L’outil 3M répare le défaut', fo1: 'Identification du réservoir par RFID ou code', fo2: 'Vérification des interverrouillages de sécurité', fo3: 'Remplissage régulé en PWM et PID', fo4: 'Mesure du débit et de la pression, et traçabilité', vision: 'Système de vision', ipc: 'PC industriel avec logiciel 3M', hmi: 'Écran opérateur', plcMaster: 'Automate maître de la cellule', plcCycle: 'Automate : cycle automatique et intégration', safetyPlc: 'Automate de sécurité Allen-Bradley', robot1: 'Robot d’inspection 1', robot2: 'Robot d’inspection 2', robot: 'Robot de réparation', tool: 'Outil abrasif', valves: 'Vannes ATEX (12 V)', meters: 'Débit et pression', trace: 'Traçabilité' },
+    photo: { tgw: 'Image d’illustration · entrepôt automatisé TGW · photo : TGWmechanics, CC BY-SA 3.0', tgwAlt: 'Navettes dans un entrepôt automatisé', },
+    diagram: {
+      p1: 'Architecture de la cellule Tesla : vision Cognex, automate Siemens et deux robots KUKA', p2: 'Architecture de la cellule Mercedes-Benz : vision, automate Siemens, PC Beckhoff, robot FANUC et outil 3M', p3: 'Architecture du système hydrogène de Forvia : IHM, automate de sécurité Allen-Bradley, vannes, débit et traçabilité',
+      label: 'Architecture du système',
+      tesla: {
+        vision: 'Système de vision',
+        plc: 'Automate maître',
+        robot1: 'Robot KUKA KRC5 #1',
+        robot2: 'Robot KUKA KRC5 #2',
+        table: 'Tables d’inspection'
+      },
+      mercedes: {
+        vision: 'Système de vision',
+        plc: 'Automate Siemens V17',
+        beckhoff: 'PC Beckhoff (logiciel 3M)',
+        robot: 'Robot FANUC',
+        tool: 'Outil 3M'
+      },
+      forvia: {
+        hmi: 'IHM PanelView',
+        plc: 'Automate de sécurité Allen-Bradley',
+        valves: 'Vannes ATEX (12V)',
+        flow: 'Débit · Flux · Pression',
+        trace: 'Traçabilité (RFID · Code)'
+      }
+    },
+    experience: {
+      title: 'Expérience',
+      j0Date: 'Juin 2026 — Présent',
+      j0Role: 'Programmeur automates · Intralogistique',
+      j0Company: 'K-LAGAN · pour TGW Logistics',
+      j0B1: 'Programmation d’automates Siemens pour les systèmes intralogistiques et les entrepôts automatisés de TGW Logistics.',
+      j0B2: 'Intégré à l’équipe projet du client, selon ses standards de programmation et de validation.',
+      j1Date: 'Juin 2024 — Mai 2026',
+      j1Role: 'Ingénieur principal en automatisation · Automates, robotique et IA industrielle',
+      j1Company: 'AGFRA · Silla, Espagne',
+      j1B1: 'Projets d’automatisation industrielle clé en main, de la conception à la mise en service.',
+      j1B2: 'Programmation d’automates et de robots industriels pour des lignes de production complexes.',
+      j1B3: 'Leadership technique d’équipes d’automatisation et mentorat d’ingénieurs juniors.',
+      j1B4: 'Développement de solutions d’IA pour environnements industriels et exploration de nouvelles lignes technologiques.',
+      j1B5: 'Recherche de programmes publics de financement pour l’innovation en IA industrielle.',
+      j2Date: 'Juin 2023 — Juin 2024',
+      j2Role: 'Programmeur d’automates et de robots',
+      j2Company: 'AUTIS Ingenieros · Gandía, Espagne',
+      j2B1: 'Développement de cellules robotiques pour des clients tels que <strong>Tesla</strong> et <strong>Mercedes-Benz</strong>.',
+      j2B2: 'Programmation KUKA, Fanuc et automates Siemens / Allen-Bradley pour l’automobile.',
+      j2B3: 'Participation aux Buy-Offs client et validation des systèmes de sécurité.',
+      j3Date: 'Juin 2019 — Juin 2023',
+      j3Role: 'Programmeur d’automates et de robots',
+      j3Company: 'Tecnología de Automatización Mafelec · El Romaní, Espagne',
+      j3B1: 'Programmation d’automates pour des clients dans l’automobile, l’électroménager et l’agroalimentaire.',
+      j3B2: 'Missions sur site en Espagne et en Europe : Valeo, Mahle, CampoFrío, Ford (Roumanie), Forvia (France).',
+      j3B3: 'Mise en œuvre de standards spécifiques : BSH, Tesla, EMS240/EMS180, standard belge.',
+      j4Date: 'Juin 2018 — Juin 2019',
+      j4Role: 'Programmeur d’automates · Formation professionnelle en alternance',
+      j4Company: 'Tecnología de Automatización Mafelec · El Romaní, Espagne',
+      j4B1: 'Formation en alternance pendant le cycle de Technicien supérieur en automatisation et robotique industrielle.',
+      j4B2: 'Premier contact professionnel avec les automates Siemens et des environnements de fabrication réels.'
+    },
+    projects: {
+      spec: { cells: 'Cellules robotisées', screw: 'Vissage', screwVal: 'Couple et angle', robots: 'Robots', robot: 'Robot', sim: 'Simulation', vision: 'Vision', dest: 'Destination', plc: 'Automate', tool: 'Outil', pressure: 'Pression', safety: 'Sécurité', hmi: 'IHM', berlin: 'Usine de Berlin', bar200: 'Jusqu’à 200 bar' },
+      title: 'Projets phares',
+      p0Date: 'Sept. 2025 — Févr. 2026', p0Title: 'Ligne robotisée d’assemblage d’onduleurs de puissance (Power Electronics)', p0Role: 'Responsable de la programmation automate et robot', p0Desc: 'Ligne de <strong>6 cellules automatisées</strong> pour assembler l’étage de puissance d’un onduleur : assemblage, vissage, manipulation robotisée et contrôle électrique final.', p0B1: 'Programme de commande complet sous <strong>Siemens TIA Portal</strong>, modulaire et évolutif.', p0B2: 'Séquence de ligne : états, synchronisation des postes et gestion des tampons.', p0B3: 'Traçabilité des références, temps de cycle, résultats de test et état de chaque poste.', p0B4: 'IHM <strong>WinCC</strong> pour l’exploitation, le diagnostic et les alarmes.', p0B5: 'Intégration en <strong>Profinet</strong> et TCP/IP des robots, visseuses, lecteurs de codes et bancs de test.', 
+      p1Date: 'Juil. — Août 2023',
+      p1Title: 'RSVS Tesla — Ligne d’inspection peinture avec robots',
+      p1Role: 'Programmeur de robots',
+      p1Desc: 'Automatisation d’une cellule d’inspection visuelle de pare-chocs pour Tesla, adaptée à différents modèles avec de hautes exigences de précision et d’efficacité. Participation au Buy-Off avant expédition à l’usine de <strong>Berlin</strong>.',
+      p1B1: 'Programmation de <strong>2 robots KUKA KRC5</strong> (KR120 r3900-2 k) sur deux tables d’inspection.',
+      p1B2: 'Simulation avec <strong>KUKA Sim Pro 3.1</strong> et ajustement avec WorkVisual V5.',
+      p1B3: 'Ajustement dynamique des trajectoires selon le modèle, basé sur le système de vision.',
+      p1B4: 'Validation du module <strong>Safety 270</strong> du robot.',
+      p1B5: 'Documentation finale et sauvegardes complètes des robots et automates.',
+      p2Date: 'Mai — Juin 2024',
+      p2Title: 'Système de réparation automatique (PoC avec outil 3M)',
+      p2Role: 'Programmeur de robots et automates',
+      p2Desc: 'Développement R&D d’une cellule robotique de réparation automatisée de défauts sur carrosseries comme <strong>preuve de concept</strong> pour Mercedes-Benz. Le succès du PoC a validé sa viabilité industrielle et ouvert la voie à un projet complet en usine.',
+      p2B1: 'Programmation du robot <strong>FANUC</strong> via TPE et simulation sous <strong>Roboguide V9</strong>.',
+      p2B2: 'Automate <strong>Siemens V17</strong> pour cycle automatique, intégration vision et outil 3M.',
+      p2B3: 'Communication avec le <strong>PC Beckhoff</strong> qui héberge le logiciel 3M de l’outil abrasif.',
+      p2B4: 'Validation directe devant le client avec exécution des cycles en direct.',
+      p2B5: 'Coordination avec les départements vision et informatique pour le maillage des points de réparation.',
+      p3Date: 'Janv. — Juil. 2025',
+      p3Title: 'Système automatisé de remplissage de réservoirs d’hydrogène',
+      p3Role: 'Responsable programmation automates',
+      p3Desc: 'Système de remplissage automatisé de réservoirs d’hydrogène, conçu pour la haute pression (<strong>jusqu’à 200 bars</strong>) et la basse pression, respectant des exigences strictes de sécurité <strong>ATEX</strong>.',
+      p3B1: 'Développement complet sur <strong>automate de sécurité Allen-Bradley</strong> avec Studio 5000.',
+      p3B2: 'Contrôle de vannes et actionneurs avec signaux <strong>à sécurité intrinsèque (12V)</strong>.',
+      p3B3: 'Développement de <strong>PWM</strong> pour l’ouverture de la vanne OTV et <strong>PID</strong> pour le remplissage.',
+      p3B4: 'IHM <strong>PanelView</strong> sur FactoryTalk 13 pour une opération sûre.',
+      p3B5: 'Intégration multi-protocoles : Modbus RTU-485 (débit/pression), TCP/IP, RFID, lecteurs de codes.',
+      p3B6: 'Standard de traçabilité personnalisé et verrouillages de sécurité logique et matérielle.'
+    },
+    ai: {
+      title: 'Projets avec IA',
+      lead: 'Des applications qui m’intéressent ou résolvent un vrai problème. Je définis le problème, je dirige les assistants IA et je vérifie le résultat : je ne me présente pas comme développeur logiciel, mais comme ingénieur en automatisation qui sait en tirer parti.',
+      solves: 'Résout :',
+      filter: 'Filtrer par catégorie',
+      cat: { all: 'Tous', apps: 'Apps', industrial: 'Industriel', rag: 'Assistants RAG', trading: 'Trading', research: 'Recherche', study: 'Études' },
+      st: { active: 'Actif', paused: 'En pause', done: 'Terminé', doc: 'Documentation', proto: 'Prototype' }
+    },
+    titulos: {
+      title: 'Diplômes et certificats',
+      lead: 'Ma formation en images haute résolution des originaux. J’ai masqué le numéro d’identité et les codes de vérification. Le titre de l’UNIR est un titre propre (non officiel), comme l’indique le document lui-même.',
+      cat: { all: 'Tous', master: 'Titre UNIR', fp: 'Titre officiel FP', robotica: 'Robotique', ia: 'Intelligence artificielle', industria: 'Industrie 4.0', electricidad: 'Électricité et prévention', otros: 'Autres' },
+      view: 'Voir le certificat', pages: 'pages', full: 'Ouvrir l’image complète', prev: 'Précédent', next: 'Suivant', close: 'Fermer', filter: 'Filtrer par catégorie'
+    },
+    clients: { title: 'Clients et usines où j’ai travaillé' },
+    techStack: {
+      title: 'Stack technologique',
+      subtitle: 'Marques et plateformes avec lesquelles je travaille au quotidien'
+    },
+    skills: {
+      title: 'Compétences techniques',
+      b1Title: 'Automatisation & Automates',
+      b2Title: 'Robotique & Simulation',
+      b3Title: 'SCADA, IHM & Vision',
+      b4Title: 'Protocoles industriels',
+      b5Title: 'Langages & Normes',
+      b6Title: 'Standards clients',
+      b6i1: 'DCP (Diagnostic Control Program)',
+      b6i2: 'EMS240 / EMS180 (contrôle d’usines)',
+      b6i3: 'Standards atelier Montage · Peinture · Belge',
+      b6i4: 'Standard Tesla (robots industriels)',
+      b6i5: 'Standard BSH (électroménager)',
+      b6i6: 'Standard Forvia Hydrogène (GLOBAL_FSE-S-PSE-E005_OT)',
+      b5i1: 'IEC 61131-3 : Ladder, FBD, SCL, ST, SFC',
+      b5i2: 'Python (niveau de base) · applications développées en orchestrant des assistants IA',
+      b5i3: 'ISA-95 · IEC 61508 · ISO 13849 · IEC 62443'
+    },
+    education: {
+      title: 'Formation',
+      e1Period: 'Nov. 2025 — Juil. 2026',
+      e1Title: 'Master non universitaire en Intelligence Artificielle dans les processus industriels et de fabrication (titre propre)',
+      e1Inst: 'UNIR — Université internationale de La Rioja · 1 500 h · 60 ECTS · Excellent (9,11)',
+      e2Period: '2017 — 2019',
+      e2Title: 'Technicien supérieur en automatisation et robotique industrielle (formation professionnelle · titre officiel)',
+      e2Inst: 'I.E.S. Bernat Guinovart · Algemesí, Espagne · Note 7,80',
+      e3Period: '2013 — 2017',
+      e3Title: 'Baccalauréat scientifique',
+      e3Inst: 'I.E.S. Sant Vicent Ferrer · Algemesí, Espagne'
+    },
+    contact: {
+      eyebrow: 'Contact',
+      labelEmail: 'E-mail',
+      labelLinkedin: 'LinkedIn',
+      labelLocation: 'Localisation',
+      valLocation: 'Valence, Espagne',
+      formTitle: 'Laissez-moi vos coordonnées',
+      formName: 'Nom',
+      formContact: 'E-mail ou téléphone',
+      formMessage: 'En bref, de quoi avez-vous besoin ?',
+      formSend: 'Envoyer',
+      formNote: 'L’envoi ouvre votre messagerie avec le message prêt.',
+      formSubject: 'Contact depuis le portfolio'
+    },
+    footer: {
+      copyright: '© <span id="year"></span> Batiste Alandete Llopis',
+      back: 'Retour en haut',
+      creditsTitle: 'Crédits des images',
+      credits: 'Logos : marques déposées de leurs propriétaires, utilisées uniquement pour identifier les clients. Photos d’illustration de Wikimedia Commons (CC BY-SA) : robots KUKA, AKomkova (4.0) ; entrepôt TGW, TGWmechanics (3.0). Détails dans assets/img/stock/CREDITS.md.'
+    }
+  },
+
+  /* ============== DEUTSCH ============== */
+  de: {
+    meta: {
+      title: 'Batiste Alandete Llopis · Automatisierungsingenieur',
+      description: 'Professionelles Portfolio von Batiste Alandete Llopis — Automatisierungsingenieur: SPS, Robotik und industrielle KI.'
+    },
+    nav: {
+      top: 'Nach oben', skip: 'Zum Inhalt springen', main: 'Hauptnavigation', theme: 'Zwischen hellem und dunklem Design wechseln', lang: 'Sprache', menu: 'Menü',
+      about: 'Über mich',
+      experience: 'Erfahrung',
+      projects: 'Projekte',
+      ai: 'KI',
+      titulos: 'Zeugnisse',
+      skills: 'Skills',
+      contact: 'Kontakt'
+    },
+    hero: {
+      eyebrow: 'Automatisierungsingenieur',
+      role: 'SPS · Robotik · <em>Industrielle KI</em>',
+      lead: 'Ich programmiere SPS und Roboter und nehme Anlagen in Betrieb. Ich habe an Projekten für <strong>Tesla</strong>, <strong>Mercedes-Benz</strong>, <strong>Ford</strong> und <strong>Forvia</strong> gearbeitet und baue KI-Werkzeuge für die Fertigung.',
+      metaLocation: 'Standort',
+      metaLocationVal: 'Valencia, Spanien',
+      metaExperience: 'Erfahrung',
+      metaExperienceVal: '+7 Jahre',
+      metaAvailability: 'Verfügbarkeit',
+      metaAvailabilityVal: 'Reisen · Führerschein B',
+      ctaProjects: 'Projekte ansehen',
+      ctaContact: 'Kontakt aufnehmen',
+      ctaCv: 'Lebenslauf herunterladen', cvHref: 'assets/docs/CV_Batiste_Alandete_EN.pdf'
+    },
+    about: {
+      title: 'Über mich',
+      lead: 'Automatisierungsingenieur mit Schwerpunkt auf <strong>SPS</strong>-Programmierung, <strong>Roboter</strong>-Integration und industriellen Systemen. Ich habe Projekte vom Konzept bis zur Inbetriebnahme geleitet und schlüsselfertige Lösungen geliefert.',
+      p2: 'Ich verfüge über fundierte Erfahrung in technischer Führung, im Mentoring von Nachwuchsingenieuren und in der Entwicklung interner Programmierstandards. Ich habe meinen Master in <strong>Künstlicher Intelligenz für die Industrie</strong> abgeschlossen und verbinde heute SPS-Programmierung bei K-LAGAN, für TGW Logistics, mit der Entwicklung KI-basierter Lösungen für die Fertigung und eigener Werkzeuge.',
+      p3: 'Mein Fokus liegt auf kontinuierlicher Verbesserung, zuverlässigen Systemen und dem Entwurf skalierbarer Automatisierungsarchitekturen.',
+      langSpanish: 'Spanisch', langSpanishLvl: 'Muttersprache',
+      langValencian: 'Valencianisch', langValencianLvl: 'Muttersprache',
+      langEnglish: 'Englisch', langEnglishLvl: 'Mittelstufe',
+      langGerman: 'Deutsch', langGermanLvl: 'A1 (im Aufbau)'
+    },
+    stats: {
+      aria: 'Kennzahlen',
+      yearsVal: '+7', yearsLabel: 'Jahre Erfahrung',
+      clientsVal: '9+', clientsLabel: 'Industriemarken und Kunden',
+      countriesVal: '3', countriesLabel: 'Einsatzländer',
+      projectsVal: '6', projectsLabel: 'Zellen in meiner größten Linie'
+    },
+    arch: { steps: 'So funktioniert es', map: 'Systemarchitektur', privacy: 'Aus Datenschutzgründen veröffentliche ich keine Fotos dieses Projekts.', seeAutis: 'Auf der AUTIS-Website ansehen', seeAgfra: 'Auf der AGFRA-Website ansehen', te1: 'Stoßfänger auf dem Prüftisch', te2: 'Die Bildverarbeitung erkennt das Modell', te3: 'Der Roboter passt seine Bahn an das Modell an', te4: 'Zwei KUKA prüfen den Lack', me1: 'Bildverarbeitung erzeugt das Netz der Reparaturpunkte', me2: 'Die SPS startet den Automatikzyklus', me3: 'Der FANUC fährt jeden Punkt an', me4: 'Das 3M-Werkzeug behebt den Defekt', fo1: 'Tankerkennung per RFID oder Code', fo2: 'Prüfung der Sicherheitsverriegelungen', fo3: 'Befüllung mit PWM- und PID-Regelung', fo4: 'Durchfluss- und Druckmessung, Rückverfolgung', vision: 'Bildverarbeitung', ipc: 'Industrie-PC mit 3M-Software', hmi: 'Bedienpanel', plcMaster: 'Leit-SPS der Zelle', plcCycle: 'SPS: Automatikzyklus und Integration', safetyPlc: 'Allen-Bradley-Sicherheits-SPS', robot1: 'Prüfroboter 1', robot2: 'Prüfroboter 2', robot: 'Reparaturroboter', tool: 'Schleifwerkzeug', valves: 'ATEX-Ventile (12 V)', meters: 'Durchfluss und Druck', trace: 'Rückverfolgung' },
+    photo: { tgw: 'Symbolbild · automatisches TGW-Lager · Foto: TGWmechanics, CC BY-SA 3.0', tgwAlt: 'Shuttles in einem automatischen Lager', },
+    diagram: {
+      p1: 'Architektur der Tesla-Zelle: Cognex-Bildverarbeitung, Siemens-SPS und zwei KUKA-Roboter', p2: 'Architektur der Mercedes-Benz-Zelle: Bildverarbeitung, Siemens-SPS, Beckhoff-PC, FANUC-Roboter und 3M-Werkzeug', p3: 'Architektur des Forvia-Wasserstoffsystems: HMI, Allen-Bradley-Sicherheits-SPS, Ventile, Durchfluss und Rückverfolgbarkeit',
+      label: 'Systemarchitektur',
+      tesla: {
+        vision: 'Bildverarbeitungssystem',
+        plc: 'Master-SPS',
+        robot1: 'KUKA KRC5 Roboter #1',
+        robot2: 'KUKA KRC5 Roboter #2',
+        table: 'Inspektionstische'
+      },
+      mercedes: {
+        vision: 'Bildverarbeitungssystem',
+        plc: 'Siemens SPS V17',
+        beckhoff: 'Beckhoff-PC (3M-Software)',
+        robot: 'FANUC-Roboter',
+        tool: '3M-Werkzeug'
+      },
+      forvia: {
+        hmi: 'PanelView-HMI',
+        plc: 'Allen-Bradley Safety-SPS',
+        valves: 'ATEX-Ventile (12 V)',
+        flow: 'Durchfluss · Strömung · Druck',
+        trace: 'Rückverfolgung (RFID · Code)'
+      }
+    },
+    experience: {
+      title: 'Berufserfahrung',
+      j0Date: 'Jun 2026 — Heute',
+      j0Role: 'SPS-Programmierer · Intralogistik',
+      j0Company: 'K-LAGAN · für TGW Logistics',
+      j0B1: 'Siemens-SPS-Programmierung für Intralogistik- und automatische Lagersysteme von TGW Logistics.',
+      j0B2: 'Eingebunden in das Projektteam des Kunden, nach dessen Programmier- und Validierungsstandards.',
+      j1Date: 'Jun 2024 — Mai 2026',
+      j1Role: 'Leitender Automatisierungsingenieur · SPS, Robotik & industrielle KI',
+      j1Company: 'AGFRA · Silla, Spanien',
+      j1B1: 'Schlüsselfertige Automatisierungsprojekte vom Entwurf bis zur Inbetriebnahme.',
+      j1B2: 'SPS- und Roboterprogrammierung für komplexe Produktionslinien.',
+      j1B3: 'Technische Leitung von Automatisierungsteams und Mentoring von Nachwuchsingenieuren.',
+      j1B4: 'Entwicklung von KI-Lösungen für industrielle Umgebungen und Erschließung neuer Technologielinien.',
+      j1B5: 'Recherche zu öffentlichen Förderprogrammen für Innovation in industriellen KI-Projekten.',
+      j2Date: 'Jun 2023 — Jun 2024',
+      j2Role: 'SPS- und Roboterprogrammierer',
+      j2Company: 'AUTIS Ingenieros · Gandía, Spanien',
+      j2B1: 'Entwicklung von Roboterzellen für Kunden wie <strong>Tesla</strong> und <strong>Mercedes-Benz</strong>.',
+      j2B2: 'KUKA-, Fanuc- und Siemens / Allen-Bradley-SPS-Programmierung für die Automobilindustrie.',
+      j2B3: 'Teilnahme an Kunden-Buy-Offs und Validierung von Sicherheitssystemen.',
+      j3Date: 'Jun 2019 — Jun 2023',
+      j3Role: 'SPS- und Roboterprogrammierer',
+      j3Company: 'Tecnología de Automatización Mafelec · El Romaní, Spanien',
+      j3B1: 'SPS-Programmierung für Kunden aus Automobil, Hausgeräten und Lebensmittelindustrie.',
+      j3B2: 'Vor-Ort-Einsätze in Spanien und Europa: Valeo, Mahle, CampoFrío, Ford (Rumänien), Forvia (Frankreich).',
+      j3B3: 'Implementierung spezifischer Standards: BSH, Tesla, EMS240/EMS180, belgischer Standard.',
+      j4Date: 'Jun 2018 — Jun 2019',
+      j4Role: 'SPS-Programmierer · Duale Berufsausbildung',
+      j4Company: 'Tecnología de Automatización Mafelec · El Romaní, Spanien',
+      j4B1: 'Duale Ausbildung während des Zyklus Höherer Techniker für Automatisierung und Industrierobotik.',
+      j4B2: 'Erster beruflicher Kontakt mit Siemens-SPS und realen Fertigungsumgebungen.'
+    },
+    projects: {
+      spec: { cells: 'Roboterzellen', screw: 'Verschraubung', screwVal: 'Drehmoment und Winkel', robots: 'Roboter', robot: 'Roboter', sim: 'Simulation', vision: 'Bildverarbeitung', dest: 'Zielort', plc: 'SPS', tool: 'Werkzeug', pressure: 'Druck', safety: 'Sicherheit', hmi: 'HMI', berlin: 'Werk Berlin', bar200: 'Bis 200 bar' },
+      title: 'Ausgewählte Projekte',
+      p0Date: 'Sept. 2025 — Febr. 2026', p0Title: 'Robotergestützte Montagelinie für Leistungswechselrichter (Power Electronics)', p0Role: 'Verantwortlich für SPS- und Roboterprogrammierung', p0Desc: 'Linie mit <strong>6 automatisierten Zellen</strong> zur Montage der Leistungsstufe eines Wechselrichters: Montage, Verschraubung, Roboterhandling und elektrische Endprüfung.', p0B1: 'Komplettes Steuerungsprogramm in <strong>Siemens TIA Portal</strong>, modular und skalierbar.', p0B2: 'Linienablauf: Zustände, Synchronisation der Stationen und Puffersteuerung.', p0B3: 'Rückverfolgbarkeit von Teilenummern, Taktzeiten, Prüfergebnissen und Stationsstatus.', p0B4: '<strong>WinCC</strong>-HMI für Bedienung, Diagnose und Alarme.', p0B5: 'Anbindung von Robotern, Schraubern, Codelesern und Prüfgeräten über <strong>Profinet</strong> und TCP/IP.', 
+      p1Date: 'Jul — Aug 2023',
+      p1Title: 'RSVS Tesla — Lackinspektionslinie mit Robotern',
+      p1Role: 'Roboterprogrammierer',
+      p1Desc: 'Automatisierung einer visuellen Inspektionszelle für Tesla-Stoßstangen, an verschiedene Modelle angepasst und mit hohen Anforderungen an Präzision und Effizienz. Teilnahme am Buy-Off vor dem Versand an das Werk in <strong>Berlin</strong>.',
+      p1B1: 'Programmierung von <strong>2 KUKA KRC5-Robotern</strong> (KR120 r3900-2 k) an zwei Inspektionstischen.',
+      p1B2: 'Simulation mit <strong>KUKA Sim Pro 3.1</strong> und Feinabstimmung mit WorkVisual V5.',
+      p1B3: 'Dynamische Bahnanpassung je nach Modell auf Basis des Bildverarbeitungssystems.',
+      p1B4: 'Validierung des <strong>Safety 270</strong>-Moduls des Roboters.',
+      p1B5: 'Abschlussdokumentation und vollständige Backups von Robotern und SPS.',
+      p2Date: 'Mai — Jun 2024',
+      p2Title: 'Automatisches Reparatursystem (PoC mit 3M-Werkzeug)',
+      p2Role: 'Roboter- und SPS-Programmierer',
+      p2Desc: 'F&E-Entwicklung einer automatisierten Roboterzelle zur Reparatur von Karosseriedefekten als <strong>Proof of Concept</strong> für Mercedes-Benz. Der Erfolg des PoC bestätigte die industrielle Machbarkeit und ebnete den Weg für ein vollständiges Werksprojekt.',
+      p2B1: 'Programmierung des <strong>FANUC</strong>-Roboters per TPE und Simulation in <strong>Roboguide V9</strong>.',
+      p2B2: '<strong>Siemens V17</strong>-SPS für den Automatikzyklus, Bildverarbeitungs- und 3M-Werkzeugintegration.',
+      p2B3: 'Kommunikation mit dem <strong>Beckhoff-PC</strong>, der die 3M-Software des Schleifwerkzeugs hostet.',
+      p2B4: 'Live-Validierung beim Kunden mit Ausführung der Zyklen in Echtzeit.',
+      p2B5: 'Koordination mit Vision- und Computing-Teams für das Netz der Reparaturpunkte.',
+      p3Date: 'Jan — Juli 2025',
+      p3Title: 'Automatisches Wasserstofftank-Befüllsystem',
+      p3Role: 'Leiter SPS-Programmierung',
+      p3Desc: 'Automatisiertes Befüllsystem für Wasserstofftanks, ausgelegt für Hochdruck (<strong>bis zu 200 bar</strong>) und Niederdruck, unter strengen <strong>ATEX</strong>-Sicherheitsanforderungen.',
+      p3B1: 'Vollständige Entwicklung auf <strong>Allen-Bradley Safety-SPS</strong> mit Studio 5000.',
+      p3B2: 'Ventil- und Aktorsteuerung mit <strong>eigensicheren Signalen (12 V)</strong>.',
+      p3B3: 'Entwicklung von <strong>PWM</strong> für die OTV-Ventilöffnung und <strong>PID</strong> für das Befüllen.',
+      p3B4: '<strong>PanelView</strong>-HMI in FactoryTalk 13 für sichere Bedienung.',
+      p3B5: 'Multiprotokoll-Integration: Modbus RTU-485 (Durchfluss/Druck), TCP/IP, RFID, Codeleser.',
+      p3B6: 'Maßgeschneiderter Rückverfolgbarkeitsstandard und Sicherheitsverriegelungen in Logik und Hardware.'
+    },
+    ai: {
+      title: 'Projekte mit KI',
+      lead: 'Anwendungen, die mich interessieren oder ein echtes Problem lösen. Ich definiere das Problem, steuere die KI-Assistenten und prüfe das Ergebnis: Ich sehe mich nicht als Softwareentwickler, sondern als Automatisierungsingenieur, der sie zu nutzen weiß.',
+      solves: 'Löst:',
+      filter: 'Nach Kategorie filtern',
+      cat: { all: 'Alle', apps: 'Apps', industrial: 'Industrie', rag: 'RAG-Assistenten', trading: 'Trading', research: 'Forschung', study: 'Studium' },
+      st: { active: 'Aktiv', paused: 'Pausiert', done: 'Abgeschlossen', doc: 'Dokumentation', proto: 'Prototyp' }
+    },
+    titulos: {
+      title: 'Abschlüsse und Zertifikate',
+      lead: 'Meine Ausbildung als hochauflösende Bilder der Originale. Ausweisnummer und Prüfcodes sind geschwärzt. Der UNIR-Abschluss ist ein eigener (nicht offizieller) Titel, wie das Dokument selbst angibt.',
+      cat: { all: 'Alle', master: 'UNIR-Abschluss', fp: 'Staatlicher Abschluss', robotica: 'Robotik', ia: 'Künstliche Intelligenz', industria: 'Industrie 4.0', electricidad: 'Elektro und Sicherheit', otros: 'Sonstiges' },
+      view: 'Zertifikat ansehen', pages: 'Seiten', full: 'Vollbild öffnen', prev: 'Zurück', next: 'Weiter', close: 'Schließen', filter: 'Nach Kategorie filtern'
+    },
+    clients: { title: 'Kunden und Werke, in denen ich gearbeitet habe' },
+    techStack: {
+      title: 'Tech-Stack',
+      subtitle: 'Marken und Plattformen, mit denen ich täglich arbeite'
+    },
+    skills: {
+      title: 'Technische Skills',
+      b1Title: 'Automatisierung & SPS',
+      b2Title: 'Robotik & Simulation',
+      b3Title: 'SCADA, HMI & Vision',
+      b4Title: 'Industrielle Protokolle',
+      b5Title: 'Sprachen & Normen',
+      b6Title: 'Kundenstandards',
+      b6i1: 'DCP (Diagnostic Control Program)',
+      b6i2: 'EMS240 / EMS180 (Werkssteuerung)',
+      b6i3: 'Hallenstandards Montage · Lackierung · Belgisch',
+      b6i4: 'Tesla-Standard (Industrieroboter)',
+      b6i5: 'BSH-Standard (Hausgeräte)',
+      b6i6: 'Forvia Wasserstoff-Standard (GLOBAL_FSE-S-PSE-E005_OT)',
+      b5i1: 'IEC 61131-3: Ladder, FBD, SCL, ST, SFC',
+      b5i2: 'Python (Grundkenntnisse) · Apps durch Steuerung von KI-Assistenten entwickelt',
+      b5i3: 'ISA-95 · IEC 61508 · ISO 13849 · IEC 62443'
+    },
+    education: {
+      title: 'Ausbildung',
+      e1Period: 'Nov 2025 — Jul 2026',
+      e1Title: 'Nicht-universitärer Master in Künstlicher Intelligenz in Industrie- und Fertigungsprozessen (eigener Abschluss)',
+      e1Inst: 'UNIR — Internationale Universität La Rioja · 1.500 Std. · 60 ECTS · Ausgezeichnet (9,11)',
+      e2Period: '2017 — 2019',
+      e2Title: 'Höherer Techniker für Automatisierung und Industrierobotik (Berufsbildung · staatlich anerkannter Abschluss)',
+      e2Inst: 'I.E.S. Bernat Guinovart · Algemesí, Spanien · Note 7,80',
+      e3Period: '2013 — 2017',
+      e3Title: 'Wissenschaftliches Abitur',
+      e3Inst: 'I.E.S. Sant Vicent Ferrer · Algemesí, Spanien'
+    },
+    contact: {
+      eyebrow: 'Kontakt',
+      labelEmail: 'E-Mail',
+      labelLinkedin: 'LinkedIn',
+      labelLocation: 'Standort',
+      valLocation: 'Valencia, Spanien',
+      formTitle: 'Hinterlassen Sie Ihre Kontaktdaten',
+      formName: 'Name',
+      formContact: 'E-Mail oder Telefon',
+      formMessage: 'Kurz: Was brauchen Sie?',
+      formSend: 'Senden',
+      formNote: 'Beim Senden öffnet sich Ihr E-Mail-Programm mit der fertigen Nachricht.',
+      formSubject: 'Kontakt über das Portfolio'
+    },
+    footer: {
+      copyright: '© <span id="year"></span> Batiste Alandete Llopis',
+      back: 'Nach oben',
+      creditsTitle: 'Bildnachweise',
+      credits: 'Logos: eingetragene Marken ihrer Inhaber, nur zur Kennzeichnung von Kunden verwendet. Symbolfotos von Wikimedia Commons (CC BY-SA): KUKA-Roboter, AKomkova (4.0); TGW-Lager, TGWmechanics (3.0). Details in assets/img/stock/CREDITS.md.'
+    }
+  }
+
+};

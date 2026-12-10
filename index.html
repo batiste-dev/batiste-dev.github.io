@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" data-i18n="meta.description" content="" />
+  <meta name="author" content="Batiste Alandete Llopis" />
+  <meta name="theme-color" content="#0b1013" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <!-- Vista previa al compartir (URL absoluta de la web publicada) -->
+  <meta property="og:url" content="https://batiste-dev.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Batiste Alandete Llopis · Ingeniero de automatización" />
+  <meta property="og:description" content="PLC, robótica e IA industrial. Proyectos para Tesla, Mercedes-Benz, Ford y Forvia, y herramientas con IA para fabricación." />
+  <meta property="og:image" content="https://batiste-dev.github.io/assets/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title data-i18n="meta.title">Batiste Alandete Llopis | Portfolio</title>
+  <script>/* fija el tema antes de pintar: evita el parpadeo claro */document.documentElement.classList.add('js');try{document.documentElement.setAttribute('data-theme',localStorage.getItem('portfolio.theme.v2')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css?v=202612102210" />
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.5"/></symbol><symbol id="i-robot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h9M8.5 21v-4M8.5 17 6 11l7-5 5 3"/><circle cx="8.5" cy="17" r="1.6"/><circle cx="6" cy="11" r="1.6"/><circle cx="13" cy="6" r="1.6"/><path d="M18 9l2.5-.5M18 9l1 2.5"/></symbol><symbol id="i-screen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 12l3-3 2 2 4-4"/></symbol><symbol id="i-pc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="12" rx="1.5"/><path d="M3 19h18M8 19v2M16 19v2"/><circle cx="7" cy="11" r=".6"/></symbol><symbol id="i-plc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M8 5v14M13 5v14M18 5v14M5.5 8h0M10.5 8h0M15.5 8h0"/></symbol><symbol id="i-disc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v6H9zM12 9v4"/><ellipse cx="12" cy="17" rx="8" ry="3.5"/></symbol><symbol id="i-valve" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v10l9-5zM21 9v10l-9-5zM12 14V6M8 6h8"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/><circle cx="12" cy="14" r="1.5"/></symbol><symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7v10h4M7 10v4M10 8v8M13 10v4"/><path d="M16 8a6 6 0 0 1 0 8M19 6a9 9 0 0 1 0 12"/></symbol><symbol id="i-part" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11c2-4 16-4 18 0l-1.5 5c-4-2-11-2-15 0z"/><path d="M7 19v2M17 19v2"/></symbol><symbol id="i-path" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19c0-8 16-4 16-14"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="5" r="2"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M8 10.5l2 2 3.5-4"/></symbol><symbol id="i-mesh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol></defs></svg>
+
+  <a class="skip" href="#about" data-i18n="nav.skip">Saltar al contenido</a>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__brand">
+        <span class="nav__brand-mark">BA</span>
+        <span class="nav__brand-name">Batiste Alandete Llopis</span>
+      </a>
+      <nav class="nav__links" id="nav-links" data-i18n-aria="nav.main" aria-label="Navegación principal">
+        <a href="#about" data-i18n="nav.about">Sobre mí</a>
+        <a href="#experience" data-i18n="nav.experience">Experiencia</a>
+        <a href="#projects" data-i18n="nav.projects">Proyectos</a>
+        <a href="#ai-projects-section" data-i18n="nav.ai">IA</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#titulos" data-i18n="nav.titulos">Títulos</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <button class="theme-toggle" data-i18n-aria="nav.theme" aria-label="Cambiar tema" type="button">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+
+      <div class="nav__lang" role="group" data-i18n-aria="nav.lang" aria-label="Idioma">
+        <button class="lang-btn" data-lang="es" aria-label="Español">
+          <svg class="flag" viewBox="0 0 60 40" aria-hidden="true">
+            <rect width="60" height="40" fill="#AA151B"/>
+            <rect y="10" width="60" height="20" fill="#F1BF00"/>
+          </svg>
+          <span class="lang-btn__code">ES</span>
+        </button>
+        <button class="lang-btn" data-lang="en" aria-label="English">
+          <svg class="flag" viewBox="0 0 60 40" aria-hidden="true">
+            <clipPath id="ukClip"><rect width="60" height="40"/></clipPath>
+            <g clip-path="url(#ukClip)">
+              <rect width="60" height="40" fill="#012169"/>
+              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/>
+              <path d="M0,0 L60,40" stroke="#C8102E" stroke-width="3" stroke-dasharray="30,30" stroke-dashoffset="0"/>
+              <path d="M60,0 L0,40" stroke="#C8102E" stroke-width="3" stroke-dasharray="30,30" stroke-dashoffset="30"/>
+              <path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/>
+              <path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="6"/>
+            </g>
+          </svg>
+          <span class="lang-btn__code">EN</span>
+        </button>
+        <button class="lang-btn" data-lang="fr" aria-label="Français">
+          <svg class="flag" viewBox="0 0 60 40" aria-hidden="true">
+            <rect width="20" height="40" fill="#0055A4"/>
+            <rect x="20" width="20" height="40" fill="#fff"/>
+            <rect x="40" width="20" height="40" fill="#EF4135"/>
+          </svg>
+          <span class="lang-btn__code">FR</span>
+        </button>
+        <button class="lang-btn" data-lang="de" aria-label="Deutsch">
+          <svg class="flag" viewBox="0 0 60 40" aria-hidden="true">
+            <rect width="60" height="13.33" fill="#000"/>
+            <rect y="13.33" width="60" height="13.33" fill="#DD0000"/>
+            <rect y="26.66" width="60" height="13.34" fill="#FFCE00"/>
+          </svg>
+          <span class="lang-btn__code">DE</span>
+        </button>
+      </div>
+
+      <button class="nav__toggle" data-i18n-aria="nav.menu" aria-label="Menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <img class="hero__photo" src="assets/img/perfil.jpg" alt="Batiste Alandete Llopis" width="720" height="720" fetchpriority="high" />
+    <div class="container hero__inner">
+      <p class="hero__eyebrow" data-i18n="hero.eyebrow"></p>
+      <h1 class="hero__title">
+        <span class="hero__name">Batiste Alandete Llopis</span>
+        <span class="hero__role" data-i18n-html="hero.role"></span>
+      </h1>
+      <p class="hero__lead" data-i18n-html="hero.lead"></p>
+
+      <div class="hero__meta">
+        <div class="meta-item">
+          <span class="meta-item__label" data-i18n="hero.metaLocation"></span>
+          <span class="meta-item__value" data-i18n="hero.metaLocationVal"></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-item__label" data-i18n="hero.metaExperience"></span>
+          <span class="meta-item__value" data-i18n="hero.metaExperienceVal"></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-item__label" data-i18n="hero.metaAvailability"></span>
+          <span class="meta-item__value" data-i18n="hero.metaAvailabilityVal"></span>
+        </div>
+      </div>
+
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary" data-i18n="hero.ctaProjects"></a>
+        <a href="#contact" class="btn btn--ghost" data-i18n="hero.ctaContact"></a>
+        <a class="btn btn--ghost" id="cv-link" href="assets/docs/CV_Batiste_Alandete_ES.pdf" download data-i18n="hero.ctaCv"></a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" data-i18n-aria="stats.aria" aria-label="Cifras">
+    <div class="container stats__grid">
+      <div class="stat">
+        <div class="stat__value" data-i18n="stats.yearsVal"></div>
+        <div class="stat__label" data-i18n="stats.yearsLabel"></div>
+      </div>
+      <div class="stat">
+        <div class="stat__value" data-i18n="stats.clientsVal"></div>
+        <div class="stat__label" data-i18n="stats.clientsLabel"></div>
+      </div>
+      <div class="stat">
+        <div class="stat__value" data-i18n="stats.countriesVal"></div>
+        <div class="stat__label" data-i18n="stats.countriesLabel"></div>
+      </div>
+      <div class="stat">
+        <div class="stat__value" data-i18n="stats.projectsVal"></div>
+        <div class="stat__label" data-i18n="stats.projectsLabel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container section__grid">
+      <div class="section__head">
+        <h2 class="section__title" data-i18n="about.title"></h2>
+      </div>
+      <div class="section__body">
+        <p class="lead" data-i18n-html="about.lead"></p>
+        <p data-i18n-html="about.p2"></p>
+        <p data-i18n="about.p3"></p>
+
+        <div class="languages">
+          <div class="lang"><span class="lang__name" data-i18n="about.langSpanish"></span><span class="lang__level" data-i18n="about.langSpanishLvl"></span></div>
+          <div class="lang"><span class="lang__name" data-i18n="about.langValencian"></span><span class="lang__level" data-i18n="about.langValencianLvl"></span></div>
+          <div class="lang"><span class="lang__name" data-i18n="about.langEnglish"></span><span class="lang__level" data-i18n="about.langEnglishLvl"></span></div>
+          <div class="lang"><span class="lang__name" data-i18n="about.langGerman"></span><span class="lang__level" data-i18n="about.langGermanLvl"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section--alt">
+    <div class="container section__grid">
+      <div class="section__head">
+        <h2 class="section__title" data-i18n="experience.title"></h2>
+      </div>
+      <div class="section__body">
+        <ol class="timeline">
+
+          <li class="timeline__item">
+            <div class="timeline__date" data-i18n="experience.j0Date"></div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="experience.j0Role"></h3>
+              <p class="timeline__company" data-i18n="experience.j0Company"></p>
+              <ul class="timeline__bullets">
+                <li data-i18n="experience.j0B1"></li>
+                <li data-i18n="experience.j0B2"></li>
+              </ul>
+              <figure class="photo"><img src="assets/img/stock/tgw.webp" data-i18n-alt="photo.tgwAlt" alt="Lanzaderas de almacén automático" width="1200" height="800" loading="lazy" decoding="async" /><figcaption data-i18n="photo.tgw">Imagen ilustrativa · almacén automático de TGW · foto: TGWmechanics, CC BY-SA 3.0</figcaption></figure>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__date" data-i18n="experience.j1Date"></div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="experience.j1Role"></h3>
+              <p class="timeline__company" data-i18n="experience.j1Company"></p>
+              <ul class="timeline__bullets">
+                <li data-i18n="experience.j1B1"></li>
+                <li data-i18n="experience.j1B2"></li>
+                <li data-i18n="experience.j1B3"></li>
+                <li data-i18n="experience.j1B4"></li>
+                <li data-i18n="experience.j1B5"></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__date" data-i18n="experience.j2Date"></div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="experience.j2Role"></h3>
+              <p class="timeline__company" data-i18n="experience.j2Company"></p>
+              <ul class="timeline__bullets">
+                <li data-i18n-html="experience.j2B1"></li>
+                <li data-i18n="experience.j2B2"></li>
+                <li data-i18n="experience.j2B3"></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__date" data-i18n="experience.j3Date"></div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="experience.j3Role"></h3>
+              <p class="timeline__company" data-i18n="experience.j3Company"></p>
+              <ul class="timeline__bullets">
+                <li data-i18n="experience.j3B1"></li>
+                <li data-i18n="experience.j3B2"></li>
+                <li data-i18n="experience.j3B3"></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__date" data-i18n="experience.j4Date"></div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="experience.j4Role"></h3>
+              <p class="timeline__company" data-i18n="experience.j4Company"></p>
+              <ul class="timeline__bullets">
+                <li data-i18n="experience.j4B1"></li>
+                <li data-i18n="experience.j4B2"></li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section--wide">
+    <div class="container section__grid">
+      <div class="section__head">
+        <h2 class="section__title" data-i18n="projects.title"></h2>
+      </div>
+      <div class="section__body cases">
+
+        <article class="stage case spot">
+          <div class="stage__txt">
+            <p class="stage__name"><span data-i18n="projects.p0Date"></span></p>
+            <h3 data-i18n="projects.p0Title"></h3>
+            <p class="case__role" data-i18n="projects.p0Role"></p>
+            <p data-i18n-html="projects.p0Desc"></p>
+          </div>
+          <dl class="stage__spec"><div><dt data-i18n="projects.spec.cells"></dt><dd>6</dd></div><div><dt data-i18n="projects.spec.plc"></dt><dd>Siemens TIA Portal</dd></div><div><dt data-i18n="projects.spec.hmi"></dt><dd>WinCC</dd></div><div><dt data-i18n="projects.spec.screw"></dt><dd data-i18n="projects.spec.screwVal"></dd></div></dl>
+          <ul class="case__did">
+            <li data-i18n-html="projects.p0B1"></li>
+            <li data-i18n-html="projects.p0B2"></li>
+            <li data-i18n-html="projects.p0B3"></li>
+            <li data-i18n-html="projects.p0B4"></li>
+            <li data-i18n-html="projects.p0B5"></li>
+          </ul>
+        </article>
+
+        <article class="stage case spot">
+          <div class="stage__txt">
+            <p class="stage__name"><img class="project__logo" src="assets/img/stock/logo-tesla.svg" alt="Tesla" /><span data-i18n="projects.p1Date"></span></p>
+            <h3 data-i18n="projects.p1Title"></h3>
+            <p class="case__role" data-i18n="projects.p1Role"></p>
+            <p data-i18n-html="projects.p1Desc"></p>
+          </div>
+          <div class="arch">
+            <h4 class="arch__h" data-i18n="arch.steps">Cómo funciona</h4>
+            <ol class="arch__steps"><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-part"/></svg></span><span data-i18n="arch.te1">Paragolpes en la mesa de inspección</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg></span><span data-i18n="arch.te2">La visión identifica el modelo</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-path"/></svg></span><span data-i18n="arch.te3">El robot ajusta su trayectoria a ese modelo</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span><span data-i18n="arch.te4">Dos KUKA inspeccionan la pintura</span></li></ol>
+            <h4 class="arch__h" data-i18n="arch.map">Arquitectura del sistema</h4>
+            <div class="arch__map">
+            <div class="arch__row"><div class="node node--in" style="--c:#5ab0ff"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg></span><span class="node__txt"><b>Cognex</b><span data-i18n="arch.vision">Sistema de visión</span></span><i class="node__proto">Ethernet/IP</i></div></div>
+            <div class="node--plc"><span class="plc__cpu"><svg class="ico" aria-hidden="true"><use href="#i-plc"/></svg><span class="node__txt"><b>Siemens TIA Portal</b><span data-i18n="arch.plcMaster">PLC maestro de la célula</span></span></span><span class="plc__rack" aria-hidden="true"><u style="--d:0.00s"></u><u style="--d:0.23s"></u><u style="--d:0.46s"></u><u style="--d:0.69s"></u><u style="--d:0.92s"></u><u style="--d:1.15s"></u></span></div>
+            <div class="arch__row"><div class="node node--out" style="--c:#34d3a4"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-robot"/></svg></span><span class="node__txt"><b>KUKA KR120 · KRC5</b><span data-i18n="arch.robot1">Robot de inspección 1</span></span><i class="node__proto">Profinet</i></div><div class="node node--out" style="--c:#34d3a4"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-robot"/></svg></span><span class="node__txt"><b>KUKA KR120 · KRC5</b><span data-i18n="arch.robot2">Robot de inspección 2</span></span><i class="node__proto">Profinet</i></div></div>
+            </div>
+            <p class="arch__ref"><span data-i18n="arch.privacy">Por políticas de privacidad no publico fotos de este proyecto.</span> <a href="https://autis.com/automotive/rsvs-robotic-surface-verification-system/" target="_blank" rel="noopener" data-i18n="arch.seeAutis">Verlo mejor en la web de AUTIS</a></p>
+          </div>
+          <dl class="stage__spec"><div><dt data-i18n="projects.spec.robots"></dt><dd>2 × KUKA KRC5</dd></div><div><dt data-i18n="projects.spec.sim"></dt><dd>KUKA Sim Pro 3.1</dd></div><div><dt data-i18n="projects.spec.vision"></dt><dd>Cognex</dd></div><div><dt data-i18n="projects.spec.dest"></dt><dd data-i18n="projects.spec.berlin"></dd></div></dl>
+          <ul class="case__did">
+            <li data-i18n-html="projects.p1B1"></li>
+            <li data-i18n-html="projects.p1B2"></li>
+            <li data-i18n="projects.p1B3"></li>
+            <li data-i18n-html="projects.p1B4"></li>
+            <li data-i18n="projects.p1B5"></li>
+          </ul>
+        </article>
+
+        <article class="stage case spot">
+          <div class="stage__txt">
+            <p class="stage__name"><img class="project__logo" src="assets/img/stock/logo-mercedes-benz.svg" alt="Mercedes-Benz" /><span data-i18n="projects.p2Date"></span></p>
+            <h3 data-i18n="projects.p2Title"></h3>
+            <p class="case__role" data-i18n="projects.p2Role"></p>
+            <p data-i18n-html="projects.p2Desc"></p>
+          </div>
+          <div class="arch">
+            <h4 class="arch__h" data-i18n="arch.steps">Cómo funciona</h4>
+            <ol class="arch__steps"><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-mesh"/></svg></span><span data-i18n="arch.me1">Visión y computación generan la malla de puntos</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-plc"/></svg></span><span data-i18n="arch.me2">El PLC lanza el ciclo automático</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-robot"/></svg></span><span data-i18n="arch.me3">El FANUC se posiciona en cada punto</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-disc"/></svg></span><span data-i18n="arch.me4">La herramienta 3M repara el defecto</span></li></ol>
+            <h4 class="arch__h" data-i18n="arch.map">Arquitectura del sistema</h4>
+            <div class="arch__map">
+            <div class="arch__row"><div class="node node--in" style="--c:#34d3a4"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg></span><span class="node__txt"><b>Vision</b><span data-i18n="arch.vision">Sistema de visión</span></span><i class="node__proto">Profinet</i></div><div class="node node--in" style="--c:#b79cff"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-pc"/></svg></span><span class="node__txt"><b>Beckhoff IPC</b><span data-i18n="arch.ipc">PC industrial con software 3M</span></span><i class="node__proto">TCP/IP</i></div></div>
+            <div class="node--plc"><span class="plc__cpu"><svg class="ico" aria-hidden="true"><use href="#i-plc"/></svg><span class="node__txt"><b>Siemens TIA V17</b><span data-i18n="arch.plcCycle">PLC: ciclo automático e integración</span></span></span><span class="plc__rack" aria-hidden="true"><u style="--d:0.00s"></u><u style="--d:0.23s"></u><u style="--d:0.46s"></u><u style="--d:0.69s"></u><u style="--d:0.92s"></u><u style="--d:1.15s"></u></span></div>
+            <div class="arch__row"><div class="node node--out" style="--c:#34d3a4"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-robot"/></svg></span><span class="node__txt"><b>FANUC + TPE</b><span data-i18n="arch.robot">Robot de reparación</span></span><i class="node__proto">Profinet</i><div class="node__child" style="--c:#ffd166"><i>EtherCAT</i><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-disc"/></svg></span><span class="node__txt"><b>3M Abrasive</b><span data-i18n="arch.tool">Herramienta abrasiva</span></span></div></div></div>
+            </div>
+            <p class="arch__ref"><span data-i18n="arch.privacy">Por políticas de privacidad no publico fotos de este proyecto.</span> <a href="https://autis.com/automotive/srs-surface-repair-system/" target="_blank" rel="noopener" data-i18n="arch.seeAutis">Verlo mejor en la web de AUTIS</a></p>
+          </div>
+          <dl class="stage__spec"><div><dt data-i18n="projects.spec.robot"></dt><dd>FANUC</dd></div><div><dt data-i18n="projects.spec.sim"></dt><dd>Roboguide V9</dd></div><div><dt data-i18n="projects.spec.plc"></dt><dd>Siemens TIA V17</dd></div><div><dt data-i18n="projects.spec.tool"></dt><dd>3M</dd></div></dl>
+          <ul class="case__did">
+            <li data-i18n-html="projects.p2B1"></li>
+            <li data-i18n-html="projects.p2B2"></li>
+            <li data-i18n-html="projects.p2B3"></li>
+            <li data-i18n="projects.p2B4"></li>
+            <li data-i18n="projects.p2B5"></li>
+          </ul>
+        </article>
+
+        <article class="stage case spot">
+          <div class="stage__txt">
+            <p class="stage__name"><img class="project__logo" src="assets/img/stock/logo-forvia.png" alt="Forvia" /><span data-i18n="projects.p3Date"></span></p>
+            <h3 data-i18n="projects.p3Title"></h3>
+            <p class="case__role" data-i18n="projects.p3Role"></p>
+            <p data-i18n-html="projects.p3Desc"></p>
+          </div>
+          <div class="arch">
+            <h4 class="arch__h" data-i18n="arch.steps">Cómo funciona</h4>
+            <ol class="arch__steps"><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg></span><span data-i18n="arch.fo1">Identificación del tanque por RFID o código</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span><span data-i18n="arch.fo2">Comprobación de enclavamientos de seguridad</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-valve"/></svg></span><span data-i18n="arch.fo3">Llenado regulado con PWM y PID</span></li><li><span class="step__dot"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg></span><span data-i18n="arch.fo4">Medida de caudal y presión, y trazabilidad</span></li></ol>
+            <h4 class="arch__h" data-i18n="arch.map">Arquitectura del sistema</h4>
+            <div class="arch__map">
+            <div class="arch__row"><div class="node node--in" style="--c:#5ab0ff"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-screen"/></svg></span><span class="node__txt"><b>PanelView · FactoryTalk View 13</b><span data-i18n="arch.hmi">Pantalla de operador</span></span><i class="node__proto">Ethernet/IP</i></div></div>
+            <div class="node--plc"><span class="plc__cpu"><svg class="ico" aria-hidden="true"><use href="#i-plc"/></svg><span class="node__txt"><b>GuardLogix · Studio 5000</b><span data-i18n="arch.safetyPlc">PLC de seguridad Allen-Bradley</span></span></span><span class="plc__rack" aria-hidden="true"><u style="--d:0.00s"></u><u style="--d:0.23s"></u><u style="--d:0.46s"></u><u style="--d:0.69s"></u><u style="--d:0.92s"></u><u style="--d:1.15s"></u></span></div>
+            <div class="arch__row"><div class="node node--out" style="--c:#ff6b6b"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-valve"/></svg></span><span class="node__txt"><b>OTV · PWM</b><span data-i18n="arch.valves">Válvulas ATEX (12 V)</span></span><i class="node__proto">Safety I/O 12 V</i></div><div class="node node--out" style="--c:#ffb454"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg></span><span class="node__txt"><b>ABB · Bronkhorst</b><span data-i18n="arch.meters">Caudal y presión</span></span><i class="node__proto">Modbus RTU-485</i></div><div class="node node--out" style="--c:#b79cff"><span class="node__ico"><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg></span><span class="node__txt"><b>RFID · Scanner</b><span data-i18n="arch.trace">Trazabilidad</span></span><i class="node__proto">Modbus TCP</i></div></div>
+            </div>
+            <p class="arch__ref"><span data-i18n="arch.privacy">Por políticas de privacidad no publico fotos de este proyecto.</span> <a href="https://agfra.es/hidrogeno" target="_blank" rel="noopener" data-i18n="arch.seeAgfra">Verlo mejor en la web de AGFRA</a></p>
+          </div>
+          <dl class="stage__spec"><div><dt data-i18n="projects.spec.plc"></dt><dd>Allen-Bradley Safety · Studio 5000</dd></div><div><dt data-i18n="projects.spec.pressure"></dt><dd data-i18n="projects.spec.bar200"></dd></div><div><dt data-i18n="projects.spec.safety"></dt><dd>ATEX</dd></div><div><dt data-i18n="projects.spec.hmi"></dt><dd>FactoryTalk View 13</dd></div></dl>
+          <ul class="case__did">
+            <li data-i18n-html="projects.p3B1"></li>
+            <li data-i18n-html="projects.p3B2"></li>
+            <li data-i18n-html="projects.p3B3"></li>
+            <li data-i18n-html="projects.p3B4"></li>
+            <li data-i18n="projects.p3B5"></li>
+            <li data-i18n="projects.p3B6"></li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="clients" aria-labelledby="clients-title">
+    <div class="container">
+      <p class="clients__title" id="clients-title" data-i18n="clients.title"></p>
+      <div class="clients__list">
+        <img src="assets/img/stock/logo-tesla.svg" alt="Tesla" loading="lazy" />
+        <img src="assets/img/stock/logo-mercedes-benz.svg" alt="Mercedes-Benz" loading="lazy" />
+        <img src="assets/img/stock/logo-ford.svg" alt="Ford" loading="lazy" />
+        <img src="assets/img/stock/logo-forvia.png" alt="Forvia" loading="lazy" />
+        <img src="assets/img/stock/logo-valeo.svg" alt="Valeo" loading="lazy" />
+        <img src="assets/img/stock/logo-mahle.svg" alt="Mahle" loading="lazy" />
+        <img src="assets/img/stock/logo-bsh.svg" alt="BSH" loading="lazy" />
+        <img src="assets/img/stock/logo-tgw.png" alt="TGW Logistics" loading="lazy" />
+        <span>CampoFrío</span>
+        <span>Power Electronics</span>
+        <span>ABB</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="tech" aria-labelledby="tech-title">
+    <div class="container">
+      <div class="tech__head">
+        <h2 class="tech__title" id="tech-title" data-i18n="techStack.title"></h2>
+        <p class="tech__subtitle" data-i18n="techStack.subtitle"></p>
+      </div>
+
+      <ul class="tech__list">
+        <li>Siemens</li><li>Rockwell Automation</li><li>KUKA</li><li>FANUC</li><li>ABB</li><li>Beckhoff</li><li>Omron</li><li>Cognex</li><li>Universal Robots</li><li>Leuze</li><li>Mitsubishi Electric</li><li>3M</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- AI PROJECTS -->
+  <section id="ai-projects-section" class="section section--alt section--wide">
+    <div class="container section__grid">
+      <div class="section__head">
+        <h2 class="section__title" data-i18n="ai.title"></h2>
+      </div>
+      <div class="section__body">
+        <p class="lead" data-i18n="ai.lead"></p>
+        <div id="ai-projects"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container section__grid">
+      <div class="section__head">
+        <h2 class="section__title" data-i18n="skills.title"></h2>
+      </div>
+      <div class="section__body">
+
+        <div class="skills">
+          <div class="skill-block">
+            <div class="skill-block__head">
+              <h3 class="skill-block__title" data-i18n="skills.b1Title"></h3>
+            </div>
+            <ul>
+              <li>Siemens TIA Portal (V13 — V18)</li>
+              <li>Siemens Step 7 · WinCC Flexible</li>
+              <li>RSLogix 5 (PLC-5) · RSLogix 5000 (V16 — V20.05)</li>
+              <li>Rockwell Studio 5000 (~v33)</li>
+              <li>Beckhoff TwinCAT 3.1</li>
+              <li>Omron Sysmac Studio V1.61</li>
+            </ul>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-block__head">
+              <h3 class="skill-block__title" data-i18n="skills.b2Title"></h3>
+            </div>
+            <ul>
+              <li>KUKA WorkVisual (V4.x — V6.x) · Sim Pro 3.1 / 4.3 · Load V5.0</li>
+              <li>FANUC Roboguide V9.1</li>
+              <li>ABB RobotStudio 2024.2</li>
+              <li>Universal Robots URSim (e-Series)</li>
+              <li>RoboDK</li>
+            </ul>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-block__head">
+              <h3 class="skill-block__title" data-i18n="skills.b3Title"></h3>
+            </div>
+            <ul>
+              <li>Rockwell FactoryTalk View (V9 — V15)</li>
+              <li>WinCC Flexible · PanelView</li>
+              <li>Cognex In-Sight Explorer</li>
+              <li>Omron · Leuze</li>
+            </ul>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-block__head">
+              <h3 class="skill-block__title" data-i18n="skills.b4Title"></h3>
+            </div>
+            <ul>
+              <li>Profinet · Profibus · EtherCAT · Ethernet/IP</li>
+              <li>Modbus RTU/TCP · TCP/IP · OPC-UA</li>
+              <li>DeviceNet · ControlNet</li>
+              <li>RS232 / RS485</li>
+            </ul>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-block__head">
+              <h3 class="skill-block__title" data-i18n="skills.b5Title"></h3>
+            </div>
+            <ul>
+              <li data-i18n="skills.b5i1"></li>
+              <li data-i18n="skills.b5i2"></li>
+              <li data-i18n="skills.b5i3"></li>
+            </ul>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-block__head">
+              <h3 class="skill-block__title" data-i18n="skills.b6Title"></h3>
+            </div>
+            <ul>
+              <li data-i18n="skills.b6i1"></li>
+              <li data-i18n="skills.b6i2"></li>
+              <li data-i18n="skills.b6i3"></li>
+              <li data-i18n="skills.b6i4"></li>
+              <li data-i18n="skills.b6i5"></li>
+              <li data-i18n="skills.b6i6"></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container section__grid">
+      <div class="section__head">
+        <h2 class="section__title" data-i18n="education.title"></h2>
+      </div>
+      <div class="section__body">
+        <div class="edu">
+          <div class="edu__period" data-i18n="education.e1Period"></div>
+          <div class="edu__body">
+            <h3 data-i18n="education.e1Title"></h3>
+            <p data-i18n="education.e1Inst"></p>
+          </div>
+        </div>
+        <div class="edu">
+          <div class="edu__period" data-i18n="education.e2Period"></div>
+          <div class="edu__body">
+            <h3 data-i18n="education.e2Title"></h3>
+            <p data-i18n="education.e2Inst"></p>
+          </div>
+        </div>
+        <div class="edu">
+          <div class="edu__period" data-i18n="education.e3Period"></div>
+          <div class="edu__body">
+            <h3 data-i18n="education.e3Title"></h3>
+            <p data-i18n="education.e3Inst"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TITLES -->
+  <section id="titulos" class="section section--alt section--wide">
+    <div class="container section__grid">
+      <div class="section__head">
+        <h2 class="section__title" data-i18n="titulos.title"></h2>
+      </div>
+      <div class="section__body">
+        <p class="lead" data-i18n="titulos.lead"></p>
+        <div id="titulos-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <dialog id="visor" class="visor" aria-label="Visor de certificados">
+    <div class="visor__bar">
+      <span class="visor__cap"></span>
+      <a class="visor__full" target="_blank" rel="noopener"></a>
+      <button type="button" class="visor__close">✕</button>
+    </div>
+    <div class="visor__stage">
+      <button type="button" class="visor__prev">‹</button>
+      <img alt="" />
+      <button type="button" class="visor__next">›</button>
+    </div>
+  </dialog>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container contact__grid">
+      <div class="contact__side">
+        <h2 class="contact__title" data-i18n="contact.eyebrow"></h2>
+        <div class="contact__channels">
+          <a class="contact__item" href="mailto:alandetebatiste@gmail.com">
+            <svg class="contact__ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            <span class="contact__text"><span class="contact__label" data-i18n="contact.labelEmail"></span><span class="contact__value">alandetebatiste@gmail.com</span></span>
+          </a>
+          <a class="contact__item" href="https://www.linkedin.com/in/batiste-alandete-llopis" target="_blank" rel="noopener noreferrer">
+            <svg class="contact__ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.1M12 17v-6.5M12 13.5c0-4 5-4 5 0V17"/></svg>
+            <span class="contact__text"><span class="contact__label" data-i18n="contact.labelLinkedin"></span><span class="contact__value">/batiste-alandete-llopis</span></span>
+          </a>
+          <div class="contact__item contact__item--static">
+            <svg class="contact__ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.400-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span class="contact__text"><span class="contact__label" data-i18n="contact.labelLocation"></span><span class="contact__value" data-i18n="contact.valLocation"></span></span>
+          </div>
+        </div>
+      </div>
+      <form class="cform">
+        <h3 class="cform__title" data-i18n="contact.formTitle"></h3>
+        <label><span data-i18n="contact.formName"></span><input name="name" required maxlength="80" autocomplete="name"></label>
+        <label><span data-i18n="contact.formContact"></span><input name="contact" required maxlength="120"></label>
+        <label class="cform__wide"><span data-i18n="contact.formMessage"></span><textarea name="message" rows="5" required maxlength="1000"></textarea></label>
+        <button type="submit" class="btn btn--primary cform__send" data-i18n="contact.formSend"></button>
+        <p class="cform__note" data-i18n="contact.formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <div class="scroll-bar" aria-hidden="true"></div>
+  <a href="#top" class="totop" data-i18n-aria="nav.top" aria-label="Volver arriba" hidden>↑</a>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span data-i18n-html="footer.copyright"></span>
+      <a href="#top" data-i18n="footer.back"></a>
+    </div>
+    <details class="container footer__credits"><summary data-i18n="footer.creditsTitle"></summary><p data-i18n="footer.credits"></p></details>
+  </footer>
+
+  <script src="assets/js/i18n.js?v=202612102210"></script>
+  <script src="assets/js/script.js?v=202612102210"></script>
+  <script src="assets/js/ai-projects.js?v=202612102210"></script>
+  <script src="assets/js/titulos.js?v=202612102210"></script>
+  <script src="assets/js/extras.js?v=202612102210"></script>
+  <script src="assets/js/editor.js?v=202612102210"></script>
+</body>
+</html>
