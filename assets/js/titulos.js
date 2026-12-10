@@ -68,7 +68,7 @@
   const root = document.getElementById('titulos-list');
   const dlg = document.getElementById('visor');
   if (!root || !dlg) return;
-  let cat = 'all', idx = 0, flat = [];
+  let idx = 0, flat = [];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const lang = () => document.documentElement.lang || 'es';
   const dict = () => (window.I18N[lang()] || window.I18N.es).titulos;
@@ -77,19 +77,21 @@
   const ttl = c => (TI[c.id] && TI[c.id][lang()]) || c.title;
   const iss = c => (IS[c.id] && IS[c.id][lang()]) || c.issuer;
   const src = (p, t) => `assets/img/titulos/${p}${t ? '-t' : ''}.webp`;
-  const list = () => C.filter(c => cat === 'all' || c.cat === cat);
 
+  // Los dos títulos oficiales/principales van como tarjeta; el resto, en lista por grupos (C ya viene ordenado)
   function render() {
-    const t = dict(), cats = ['all', ...new Set(C.map(c => c.cat))];
+    const t = dict(), main = C.filter(c => OFFICIAL.includes(c.id)), rest = C.filter(c => !OFFICIAL.includes(c.id));
     root.innerHTML =
-      `<div class="ai-filters" role="group" aria-label="${esc(t.filter)}">${cats.map(k =>
-        `<button type="button" class="ai-chip${k === cat ? ' is-active' : ''}" data-cat="${k}" aria-pressed="${k === cat}">${t.cat[k]} <small>${k === 'all' ? C.length : C.filter(c => c.cat === k).length}</small></button>`).join('')}</div>` +
-      `<ul class="tit-grid">${list().map(c =>
-        `<li class="tit-card${c.cat === 'master' || c.cat === 'fp' ? ' tit-card--feat' : ''}"><button type="button" class="tit-open" data-id="${c.id}" aria-label="${esc(t.view)}: ${esc(ttl(c))}">` +
+      `<ul class="tit-grid">${main.map(c =>
+        `<li><button type="button" class="tit-open" data-id="${c.id}" aria-label="${esc(t.view)}: ${esc(ttl(c))}">` +
         `<span class="tit-thumb"><img src="${src(c.pages[0], 1)}" alt="" loading="lazy">${c.pages.length > 1 ? `<span class="tit-pages">${c.pages.length} ${esc(t.pages)}</span>` : ''}</span>` +
         `<span class="tit-info"><span class="tit-issuer">${esc(iss(c))}</span><span class="tit-title">${esc(ttl(c))}</span>` +
-        (lang() !== 'es' && OFFICIAL.includes(c.id) ? `<span class="tit-orig">${esc(c.title)}</span>` : '') +
-        `<span class="tit-meta">${esc([fmt(c.date), txt(c)].filter(Boolean).join(' · '))}</span></span></button></li>`).join('')}</ul>`;
+        (lang() !== 'es' ? `<span class="tit-orig">${esc(c.title)}</span>` : '') +
+        `<span class="tit-meta">${esc([fmt(c.date), txt(c)].filter(Boolean).join(' · '))}</span></span></button></li>`).join('')}</ul>` +
+      `<div class="tit-groups">${[...new Set(rest.map(c => c.cat))].map(k =>
+        `<section><h3 class="tit-group">${esc(t.cat[k])}</h3><ul>${rest.filter(c => c.cat === k).map(c =>
+          `<li><button type="button" class="tit-open tit-row" data-id="${c.id}"><span class="tit-name">${esc(ttl(c))}</span>` +
+          `<span class="tit-meta">${esc([iss(c), c.date.slice(0, 4)].filter(Boolean).join(' · '))}</span></button></li>`).join('')}</ul></section>`).join('')}</div>`;
   }
 
   function show() {
@@ -103,11 +105,9 @@
   const go = n => { idx = (idx + n + flat.length) % flat.length; show(); };
 
   root.addEventListener('click', e => {
-    const k = e.target.closest('.ai-chip');
-    if (k) { cat = k.dataset.cat; render(); root.querySelector(`.ai-chip[data-cat="${cat}"]`)?.focus(); return; }
     const o = e.target.closest('.tit-open');
     if (!o) return;
-    flat = list().flatMap(c => c.pages.map((p, i) => ({ c, p, i })));
+    flat = C.flatMap(c => c.pages.map((p, i) => ({ c, p, i })));
     idx = Math.max(0, flat.findIndex(f => f.c.id === o.dataset.id));
     show(); dlg.showModal();
   });
